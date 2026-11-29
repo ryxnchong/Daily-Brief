@@ -1,27 +1,13 @@
 {
   "date": "2026-11-29",
-  "updated": 1795956621,
+  "updated": 1795986257,
   "tabs": {
     "global": [
-      {
-        "title": "Turkey's capital markets catch cold from funds crisis - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS3lROFVRYjM4YU8zM0VfZjVwMEVLZC1oNWtyUmRzZThnYkNwa28yZlNMRDhBaHAwMkdfQ0lObE1ZSjZEb1dMNzdORFdBSEI3aXZpRl9Rb2xOTEI2SklOellmVHVlVG1qT1BMM0JKdWhpX2NyRWowOVoxTnA4TnVOSDJuTURmd0xHR3VKakhHblU0M3NwVGpZQ0JZU0swbmZtcUxR?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 14:29:51 GMT",
-        "snippet": "Turkey's capital markets catch cold from funds crisis&nbsp;&nbsp;Reuters",
-        "source": "Reuters"
-      },
       {
         "title": "India markets regulator considering platform for trading pre-IPO shares - Reuters",
         "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZFlEaUhickZwaDlUMWVJTjI0X3JBdTRhNmwyUTl5LWZOcUN0ZFo3VnZQYl9KRUFEcWRQTjVqSG1KMllFdGRwLUFCM095QVg4MjVHU2QzX3A3cWFaZC1jOWJ1aGFNS2Jrb3BFUGVTWENMT1BPajJGMm1YNG5kNnRIUXdaNzVqRjZaeWJrRzI1dTM0WjJFVkV2SHRwUUI2MXRWeU5lQkNHZG1wWHBQN2JtTzF5MXRER3pGdm9PZg?oc=5",
         "pubDate": "Sat, 28 Nov 2026 15:22:08 GMT",
         "snippet": "India markets regulator considering platform for trading pre-IPO shares&nbsp;&nbsp;Reuters",
-        "source": "Reuters"
-      },
-      {
-        "title": "S&P cuts France outlook to negative on budget, politics - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSHlHVU5tTTJaQ21PUzY4S1VubHVSYk5rMy1rRFJYbWpKTUNLR0ljaGNMTklRLTVGSC1YN3FLeV9BNFRVbmMzM25jckV0MHJ0ME5GMGxheEwtS2lNWWVTc1lGdkloLURKc2FxWEkwZ3plS0ZFV2hqR09DNEpmeGp0QV85alE0c0xINHV1bTZSUko1UklHZk5DYUtsWmptekpxN3JjakVWeFItNjhMYllSMF96QWVzOU1LeW5JcnNNNkhiYXhpSUE?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 22:46:09 GMT",
-        "snippet": "S&P cuts France outlook to negative on budget, politics&nbsp;&nbsp;Reuters",
         "source": "Reuters"
       },
       {
@@ -32,10 +18,24 @@
         "source": "Reuters"
       },
       {
+        "title": "Emerging markets will overtake developed economies by 2034, report says - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQkp3VHJWQjJlbzJpSFV0MmxFWXhFcjRxbFV4OVdxUmgzdU1EbUpyVGRaZG9HMjZPRVp1bG5VU21QdFpBRko1d1BUZnZqejlmLWhZR1pkODduQVVMWXRfOVlaLWh1VGdKQ3V3RjNNMXRGdWdwZmpvUzNtbHdFM0FXS3k5VmhvQ3ZQUmVxOUNLMXNKUW1HUTIxNFlMN1Y2MEptLXF3TTJCOTZ1NVB1NGYxVXNzX3FiZlBCakE?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 15:04:12 GMT",
+        "snippet": "Emerging markets will overtake developed economies by 2034, report says&nbsp;&nbsp;Reuters",
+        "source": "Reuters"
+      },
+      {
         "title": "Wall Street ends higher as battered AI stocks gain in volatile week - Reuters",
         "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVGx5dUNYcGtCM2ZGUXB0RDNfNzF5TkNJNEctdjFiak5JRHExWWZVODg2c3hDcDZCUjdpWGpVYUg2bFE4UE5NQVJZUk52UzZGS082TTJiRWN4MTVxQlNXSTlmWnkzXzlyUzJONjlGSkNzVFNFSUlvRTRXQWxpbC1mQ2llcXRWWEIwZlpnVjBDZy1LcXU0MGc?oc=5",
         "pubDate": "Fri, 27 Nov 2026 22:10:11 GMT",
         "snippet": "Wall Street ends higher as battered AI stocks gain in volatile week&nbsp;&nbsp;Reuters",
+        "source": "Reuters"
+      },
+      {
+        "title": "S&P cuts France outlook to negative on budget, politics - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSHlHVU5tTTJaQ21PUzY4S1VubHVSYk5rMy1rRFJYbWpKTUNLR0ljaGNMTklRLTVGSC1YN3FLeV9BNFRVbmMzM25jckV0MHJ0ME5GMGxheEwtS2lNWWVTc1lGdkloLURKc2FxWEkwZ3plS0ZFV2hqR09DNEpmeGp0QV85alE0c0xINHV1bTZSUko1UklHZk5DYUtsWmptekpxN3JjakVWeFItNjhMYllSMF96QWVzOU1LeW5JcnNNNkhiYXhpSUE?oc=5",
+        "pubDate": "Fri, 27 Nov 2026 22:46:09 GMT",
+        "snippet": "S&P cuts France outlook to negative on budget, politics&nbsp;&nbsp;Reuters",
         "source": "Reuters"
       },
       {
@@ -46,46 +46,60 @@
         "source": "Reuters"
       },
       {
-        "title": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks - Bloomberg.com",
+        "title": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks - Bloomberg",
         "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSFF0a1JMSzd6S0h6Ull2bUUxSmlfTW5NTnp3UnFrRmN2V3ItUnk5NTFuWWtHNlJwMVNMN3NmQkFLVUlqN2pTUmNrY1B6X0p3NkZIcGx3SVhHWV9vV1pnVUsxdEFfeGJJTUotMm4tTDVXUnVKNjNvdVduVF9rUjc1Mjl2TThOaGlPUlZtMXZSOXZsZFU3dHNySF83ZXo0NGpneGlwZWZPbW5sMkRla1FoQlluNW8?oc=5",
         "pubDate": "Sat, 28 Nov 2026 10:00:00 GMT",
-        "snippet": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks&nbsp;&nbsp;Bloomberg.com",
+        "snippet": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks&nbsp;&nbsp;Bloomberg",
         "source": "Bloomberg"
       },
       {
-        "title": "Charting the Global Economy: US Consumers Temper Spending - Bloomberg.com",
+        "title": "Emerging-Market Bonds Prove Their Mettle as AI Trade Cracks - Bloomberg",
+        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNMGhCeUQ0aE90enBIcjFNNXlYTzd3THdwTW1GalgwZ2x0Tzl6U3lWRmp3dm9DSWxCek1YUjJ0cVYtaXkzVjJJTHhQUG9HeGxuMnNoTHZmUzVxeV81SjczeW1Oam15eXpVa2lKR3JKRVIwVTNicEFLWG85RklqaWZ6ZmpkTk1mZkFtQlFaN3Y0N0RFZFFrVkozVVB0b3JkNE9YbEczNThtZ1NCM3dla244?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 13:00:00 GMT",
+        "snippet": "Emerging-Market Bonds Prove Their Mettle as AI Trade Cracks&nbsp;&nbsp;Bloomberg",
+        "source": "Bloomberg"
+      },
+      {
+        "title": "Charting the Global Economy: US Consumers Temper Spending - Bloomberg",
         "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNQ0dzdnRZY05KR3lReFBKeUJkRE4wR2lpdXZrYXlQTHNVSFBIUFZCeXJ4U2VncnBwXzF5dndpY2E1dk1aT3NTeF9xLUlzbFRoQ202MnRPYUlMdEdMVWtCZTFuTXVPRWdiME5KREhjTkxfOVVVUnYyWi1aWEZGRVRsRURTVzZyamNqTlJjTlNRRURvdWp2OWhDTXN3MkpGZEl3WW9qeEF0VUlnUXJhYjItNl9GX2hrNjZLTWFj?oc=5",
         "pubDate": "Sat, 28 Nov 2026 10:00:00 GMT",
-        "snippet": "Charting the Global Economy: US Consumers Temper Spending&nbsp;&nbsp;Bloomberg.com",
+        "snippet": "Charting the Global Economy: US Consumers Temper Spending&nbsp;&nbsp;Bloomberg",
         "source": "Bloomberg"
       },
       {
-        "title": "The West Faces an Impossible Choice With China\u2019s Cheap Exports - Bloomberg.com",
+        "title": "The West Faces an Impossible Choice With China\u2019s Cheap Exports - Bloomberg",
         "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbzVVcDREMXktRGJVcy1FQ1R3VVRxSVFZX2g5SkdrS0lYNjVRM2FQYmlFbm81c0FMXzRIMEtSNFZzcVRZZHlvT3hBcHBjQ21CM1hYUmJoeGVtYVZ4eFNJSW4temNsdUpzb3k0Q2VPYTdHV2NKZjF1RFV0SnMwNlgydlJrNC1KQndVRFFCN1BTaVI5LUN4RUhMZTZyd0R6a1pHQjBSS3FvTE9SVzJZSXpxa18wTWNNQQ?oc=5",
         "pubDate": "Sat, 28 Nov 2026 11:45:01 GMT",
-        "snippet": "The West Faces an Impossible Choice With China\u2019s Cheap Exports&nbsp;&nbsp;Bloomberg.com",
+        "snippet": "The West Faces an Impossible Choice With China\u2019s Cheap Exports&nbsp;&nbsp;Bloomberg",
         "source": "Bloomberg"
       },
       {
-        "title": "RBI Steps Up Gold Loan Scrutiny as Bullion Rout Signals Strain - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYjhmSUs2VlExTUlfWUZQWW9iaW1RZGxBbWgzOTE0NjhYc0k2ZUZjdm1US2d0Z1BZNmR6cDVpUnZqQU5kTVFPbk1LdzQ2SEhxZE5PMWhJUGZxS1Q1TVVZMS1ybndvOExyTlZNdVJ0aHhnOGFSb1NmX1luaG93dy1SVXdEUl9CZmRHQnVPR3FRZlRCSjM1dFptNER4dTVtb1ZTLWtQd0VlY2ZoX2xWaFFGUmIzTQ?oc=5",
-        "pubDate": "Sat, 28 Nov 2026 06:39:00 GMT",
-        "snippet": "RBI Steps Up Gold Loan Scrutiny as Bullion Rout Signals Strain&nbsp;&nbsp;Bloomberg.com",
+        "title": "Eisenkot and Netanyahu Hold Talks as Coalition Deadline Nears - Bloomberg",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOUpNdHpEaE9qTXk0N2RKa2NUQ3ZabTE3aEZOOEh4S3lLX0wtU2ZtcFQ0RzdPNktleWJfN2VEV1R2NUJWb0ZqZ0wzOWp4WU9XUDhrY2Y3ck5kWU1DRWhqMmhSX1dQOHU1WlJoWDFCakE5N1BraDhwUFpKVHhvSk8wV19RN1V2TTNOblZUOWVUX1RWS0ZNX0ZqeVBITVdxZVg1dHhSQXdWUUVHMXVFTmd3SlFR?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 14:52:15 GMT",
+        "snippet": "Eisenkot and Netanyahu Hold Talks as Coalition Deadline Nears&nbsp;&nbsp;Bloomberg",
         "source": "Bloomberg"
       },
       {
-        "title": "Australia\u2019s Home Auction Clearance Rate Drops to Six-Year Low - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPRnllTEEzSWwwRHJhV1F3SXRVZDFTeHJwRGpsSXhUb21FVlI5cEktN1RtTEcxcnFoTEJpVzBRU2RvTXZuaE5fRFhpRTg0d1BLQ1ZLUXF6RFcybnAyNjhodndvS3dfeEZMM0xvQUo2ZFBIdldZRGpOWnYzaG1pc3NzWkpYbXhkZXJCY2lxMVp2dUtIVVpsaEFtbWhvZzRITk9uZVhwMjZNYUUtM1NzY3dYblR3?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 04:48:00 GMT",
-        "snippet": "Australia\u2019s Home Auction Clearance Rate Drops to Six-Year Low&nbsp;&nbsp;Bloomberg.com",
+        "title": "Louis Vuitton Said to Plan China Chief Change After Sales Plunge - Bloomberg",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQRWJqOU9mblV5c3ZRQkRoVk1NNjdmVDBEVUkxWnhNc1FZX3NROXlYQzg4Szd1Vi13bzhnZ0VUSjVKNjNweEFvbzlrall0MkNoay1fMlowMDJmcU1MUVdyMGFWVkJwVEhLdUEwRHVEMGFELWZ6bXpDWEpIZnBteGlrNjNuVjhveThYeWk0aV91SGp4Wm0tUWVhd3N4QUg4cl9yczBpM0tfN2FvaVUyMGR6cU5pUzR2QQ?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 13:22:12 GMT",
+        "snippet": "Louis Vuitton Said to Plan China Chief Change After Sales Plunge&nbsp;&nbsp;Bloomberg",
         "source": "Bloomberg"
       },
       {
-        "title": "Trump\u2019s AI Gambit Fuels Wild Thanksgiving Week on Wall Street - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcFBtQzZXcFliTUQ0S3RaX3ZmZ1dIYlZxT3c2SDFHSElpVzdFajZ3TFRSUG80MHRHZURmankyTFdBMGNrRkZUZzZ3NHRUc2pYUGpJNGtRSTVHc0lHNExhaE10WF8yRUpNUVhaUTk1ZW9WaWdLa3RPem5WTDVIT0g1RlY1RldiWm1vd1ZvajQzaWNnSW1ldlF5SjV5VlBsdm91Mkx2UWs3eXh1cDEyRm5MMEl3?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 18:43:36 GMT",
-        "snippet": "Trump\u2019s AI Gambit Fuels Wild Thanksgiving Week on Wall Street&nbsp;&nbsp;Bloomberg.com",
-        "source": "Bloomberg"
+        "title": "4 big things we're watching in the stock market in the week ahead - CNBC",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOcVFxZ19PZFpzR1RzcVVaZUZKM2FxZnZRYTV0M3NtcnhhN05iR3pRTi1vaFh3OFI3TDQ5dG1tUHYxVVFzWGVlVGZHMVNBTGFucnp0MV9Oc2RPMllHYTZhVU80dTJqWEJqS3haMFRaTGIxVTlhcFZZV0tkdDdrc1RKV2NIR0FjTWZZdW9MMGR3cnR6ZDF1TTFRRmc0RkdUYzU0TFJ6SVNmbWhocWpudGd6ZlZmM2pGZw?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 15:49:19 GMT",
+        "snippet": "4 big things we're watching in the stock market in the week ahead&nbsp;&nbsp;CNBC",
+        "source": "CNBC"
+      },
+      {
+        "title": "What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead - CNBC",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZHAzRTZWNDduNTh0MHlaRU5RMXREdkFmdEdEc2lDczhnaGtQOGNXN2w0U1M2ck1MSm1iODhWTE5keC13M0FDNWZxY29LbnZrZDRXbUlOZEhaM0tMTHR3UmxtTG1SU29xUHZ0ZnBLUmx5amZEUnVSb0J0QW9LV2JLWnc0Y0dGZHFoaDVNc3ZYckNaNms?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 18:31:17 GMT",
+        "snippet": "What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead&nbsp;&nbsp;CNBC",
+        "source": "CNBC"
       },
       {
         "title": "K-beauty\u2019s global boom draws investors \u2014 but can the growth last? - CNBC",
@@ -116,20 +130,6 @@
         "source": "CNBC"
       },
       {
-        "title": "AI data center boom strains construction labor across the U.S. - CNBC",
-        "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOZlk5SXpqS0dld25tZjVZb0dndDNRaG0zS01pU2p0WUlQdl9EV3N6Q3h0T2F3ekdzbV9vazFDRWdEajByOHV3bUt5V2lJZ3NHSkpWWjBuc2N2dkY0NVZ4TlJfN21LanJ3aThJMUNLZkxDOWNuS1c4QWxsRW9pc1BmREw0TkE1WEdXTXJ1cWgxSdIBlAFBVV95cUxQQldXT0NtOGotNWMxTUxEUVktZkhiS3FYRHFPLVUzSU9zN3BvSzkyQmpZRlpmSnVnczFGd0taY1ZXNDJZM1drMW8wZXlqMTRnT3RqNU1FdFYtR1hZeG9tVFBWdXZHU3lkNUNqbXZsMElSejN2cnBVejNDTTUwR3lMVkFnVkF5WFBEbVotUGctaW5JN21F?oc=5",
-        "pubDate": "Sat, 28 Nov 2026 14:00:01 GMT",
-        "snippet": "AI data center boom strains construction labor across the U.S.&nbsp;&nbsp;CNBC",
-        "source": "CNBC"
-      },
-      {
-        "title": "The Iran war could shatter rising expectations of surplus oil supply in coming months - CNBC",
-        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPbzBpemoxOFl4RTVfT2RFQ2NKTUdlTmxrU2lNTTZQQ01zMGgzcU5oTUctQzRhWG53QXBXbVFmQ2dlWUVBTXM3OTk2RmFZWVhHdjhvSGVSY1JCQUtfU1duMnlMWThmeGVwak5UeWFBTVNoLVhkWUhkSl9PWVZITFdPQ2pDQdIBiAFBVV95cUxPSkdLd01vQnlLVklZNDB5WnBwT1A2NGtDRTE5bVMxNFlNTFFrQmswQWd2ZEN2ZHpnOW5IVGtHYUk2ejJPRzZ5RWNpRXhPREZ0UmJRRDh2N2UtN0hvOW81UVRUQkF3U1AtQUJkZndjMW5xbS0xMXA4RzlrQ3ItbkRGS3FqM3NuQ1Mt?oc=5",
-        "pubDate": "Sat, 28 Nov 2026 13:50:51 GMT",
-        "snippet": "The Iran war could shatter rising expectations of surplus oil supply in coming months&nbsp;&nbsp;CNBC",
-        "source": "CNBC"
-      },
-      {
         "title": "\u2018Get on the AI train or get hit by it\u2019: The chase is on for a UK productivity revival - Financial Times",
         "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTzBZNFEwSTdwdmZOU3pXM1A3b0pFWjRjQmZxMjY5M09DOTdjTng5U0o4TDYyRGFvd1JZWXRxSHNINlZTNUNxMnR1NnVzMngtZWhzTnFWTmc0WXJCbmY0czBsMGxwdkZYMEExbndZbzl4LVBtaFotaTlDOTAwWVYweG9kOVA?oc=5",
         "pubDate": "Sun, 29 Nov 2026 05:01:18 GMT",
@@ -146,15 +146,15 @@
       {
         "title": "How to get more UK money into UK equity markets - Financial Times",
         "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNcXo0b1hzQU82XzUwVzY5WWpBTVRtei1QN28wNTh2TnhjVGxMdWpYRHJyTG1wN0FEMjJiQWdTUFZ5ekFvSTBsNXd6bThfVkxiRWVNajRDQjZRaHViNEVqUnE2TjVabkgyQlVGTHZqWURoT3hkRkx1OUNpNWlPY3VJc3Q2Ny0?oc=5",
-        "pubDate": "Sat, 28 Nov 2026 05:02:57 GMT",
+        "pubDate": "Sat, 28 Nov 2026 05:00:41 GMT",
         "snippet": "How to get more UK money into UK equity markets&nbsp;&nbsp;Financial Times",
         "source": "FT"
       },
       {
-        "title": "Wave of cyber incidents rattles western economies - Financial Times",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbVZYdGhFVGl3TGJlNWpsY3FQM2Y4WjJtaDZSSzZBZWxVYXE4d28zbWF5RmJPTDVoVE9Zcy1nVkRTOHAzV190QTVGdEluZnByZXZPa3h6eGZGYS1WNER6cS1ObEc0ZmFWajA5bU5BR2lHalR0VURfZ001TW1WYjJkZFFyZkk?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 16:19:21 GMT",
-        "snippet": "Wave of cyber incidents rattles western economies&nbsp;&nbsp;Financial Times",
+        "title": "US corn farmers\u2019 push for ethanol \u2018lifeline\u2019 rankles oil refiners - Financial Times",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQLXhoTmNVOEFnXzhDZVdxTzA3YVNOdGNiQ0pLTEQ0ak4tc19vSHphNTY3RTdQbW9FLWVWaEJhZzNXZUtFblliWHFwUTlrWERBcmhVaXRKenBET2RkSnQ1MS1jb2k5ZjBZVE5Yb29uOFcyLXM0MVplSlB6QXZFTUVadjN5eDg?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 16:00:02 GMT",
+        "snippet": "US corn farmers\u2019 push for ethanol \u2018lifeline\u2019 rankles oil refiners&nbsp;&nbsp;Financial Times",
         "source": "FT"
       },
       {
@@ -165,10 +165,10 @@
         "source": "FT"
       },
       {
-        "title": "Trump\u2019s Nvidia intervention has a cost for US stocks - Financial Times",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUjltZWJOXzNQRVU0WXZNN3VaLUN5OW9YVk9odVhDSlU2eVM5Q0QzUzltSG1rMVpyTDJrdlZCQVgxaW9tSlU2YVZhdUhKbExLeVg3NFRpZ1ItNTZ3ODQySkktdlY0WmFEd29BbHJJR0MwWllqMlVhUDhFdTJIU1ZsRmZ0MTE?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 18:26:25 GMT",
-        "snippet": "Trump\u2019s Nvidia intervention has a cost for US stocks&nbsp;&nbsp;Financial Times",
+        "title": "The new ECB team could quickly be tested - Financial Times",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOFlxNldtODc4R0VIWnRPS1pNcFNxRmFiem5TOWEzZ1JOVVF6c1gwcHdVNEQ4RFZxTHNCdmNjeDJhWTZTWGhvRW9lQ1dlRHhqdjAyajVnSWhGbG5EanVJM0VMcWU0TERHc1N3UVN0ZnE0WC1sS2JGN3M0SHFoZThsb3M0Tnc?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 12:11:05 GMT",
+        "snippet": "The new ECB team could quickly be tested&nbsp;&nbsp;Financial Times",
         "source": "FT"
       }
     ],
@@ -176,36 +176,22 @@
       {
         "title": "PODCAST: AI-savvy shoppers, migrant deaths cloud Spain's vote and Alaska beer row hits Supreme Court - Reuters",
         "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNEU2RDNjV3B0QmlySF9BaGFYTWZhSV9KWW1LVlVZZUdVdjNVd05rQTNJaXdJT3F3LXFZR0JEQks4RGFkNVNKLUZVS2JqMHJSX3UwSWw5U3QzMFo0d0RmaVJVazVCdDdxZHM2Q1hvVzhXcGU4MlQ3VDVqanZNSU1INkdmalhtdDhMUHMtRmRPSDFCVzBFU1phalk0UFpDcXk0c1o2cENrYmJFNWgtdE5Ec3ZpRjhMOW5Ldk1Jelc5V1U5UQ?oc=5",
-        "pubDate": "Sat, 28 Nov 2026 15:12:34 GMT",
+        "pubDate": "Sat, 28 Nov 2026 14:47:00 GMT",
         "snippet": "PODCAST: AI-savvy shoppers, migrant deaths cloud Spain's vote and Alaska beer row hits Supreme Court&nbsp;&nbsp;Reuters",
-        "source": "Reuters Tech"
-      },
-      {
-        "title": "Poland signs contract with Palantir worth $300 mln over 5 years - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPcE9acGJ4ZnNpRGhDSXVvN1lpUWNyQTlJalVfQ25acTN3Q0JuTW9ydHFPb3paNUx4MEQxQUhpSnVfV0xwaEVvblo3NG8xOGtMZHlLdEs0Qi1iSGVhM1RYcVg4ZlhjU0VfYW9ReFk2cU1DdXVWMzVweElzQjkyN0ZZUFZjTDNaZmk4TF9jTnhGZDVDRnRuVWxaaUhxckxQTEJQYVJmTERxRFlGaFpNSGc?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 14:48:10 GMT",
-        "snippet": "Poland signs contract with Palantir worth $300 mln over 5 years&nbsp;&nbsp;Reuters",
         "source": "Reuters Tech"
       },
       {
         "title": "OpenAI countersues Apple for stealing trade secrets - Reuters",
         "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQa0FibW0xZFFBUlJ2MGJkd0NEcWZtRzkzUkdWcFl1VnlRN2dRMkpjWHpKVXlIekttSno1b1RMeWxJN2dtU0ZlS085Y1ZqTkpfM2Jaci13RUdMNFVPOWtqRldaazVrX25mMExUSkU0SmJRcHJsdnZxMWJXU05MNXFzc211YzlXNzMwRTVUM1k1MW5RQTdHbnRpU1p6Y2hQMFE0UnVBSk45eHg?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 18:28:00 GMT",
+        "pubDate": "Sat, 28 Nov 2026 11:11:22 GMT",
         "snippet": "OpenAI countersues Apple for stealing trade secrets&nbsp;&nbsp;Reuters",
         "source": "Reuters Tech"
       },
       {
-        "title": "US goods trade deficit deteriorates further as AI helps to lift imports to record high - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPOUhkOFctdmNWVmE4V25NYVFPXy1fbmpLZnJubGRnZDZQVkk1alZaNE1hMjNJMkVxMFY5aFZVclJnTmM5WkhEVjM0OUFlMEVXc2pLX3VGMzBZOVFuZ0JqWHFTWWROTmY5dkFzMDdSTFR4THE2WEt6dmd6ZVVob1kwOFdyUHpvaVZndmExTTEtbG80VVN4?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 16:52:21 GMT",
-        "snippet": "US goods trade deficit deteriorates further as AI helps to lift imports to record high&nbsp;&nbsp;Reuters",
-        "source": "Reuters Tech"
-      },
-      {
-        "title": "A million satellites? What SpaceX's Starmind could mean for Earth and space - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZlFOVkZidW11cWF5bnp4dktKSGE0MG43eWZhOGxuckt4QnlxcHNNTHlSTlFnR2lFWDVRNzlvcEdyZk5DdlM0Y3BDdzJGQVlkQXFCN0VmMVRTeXNHT3F6bU0zb3hwbkZoT1ExV2VfZnNQR2lBRER1bDVWZ010OFFqZTNWRElaRG43dlNfQVN3RGNqS1JFcWlSY0dLbU5LOGRWZ01SdHoxTF8xNEFORk1vLXRUYkVlMTBRekFLTQ?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 15:06:00 GMT",
-        "snippet": "A million satellites? What SpaceX's Starmind could mean for Earth and space&nbsp;&nbsp;Reuters",
+        "title": "Wall Street ends higher as battered AI stocks gain in volatile week - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVGx5dUNYcGtCM2ZGUXB0RDNfNzF5TkNJNEctdjFiak5JRHExWWZVODg2c3hDcDZCUjdpWGpVYUg2bFE4UE5NQVJZUk52UzZGS082TTJiRWN4MTVxQlNXSTlmWnkzXzlyUzJONjlGSkNzVFNFSUlvRTRXQWxpbC1mQ2llcXRWWEIwZlpnVjBDZy1LcXU0MGc?oc=5",
+        "pubDate": "Fri, 27 Nov 2026 22:10:11 GMT",
+        "snippet": "Wall Street ends higher as battered AI stocks gain in volatile week&nbsp;&nbsp;Reuters",
         "source": "Reuters Tech"
       },
       {
@@ -216,38 +202,31 @@
         "source": "Reuters Tech"
       },
       {
-        "title": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOajRDYnpkT2kwWEdlR2REeG93cnBZdkdsYmo3dTFmaVp3enZYN3Jid0RYVWZwNXJvcE00OG5FNjdwd0MzQXpFV1gzeUxkdnhxTVNoaGVNRmpnRllMTGY4emNtNW9VYnc4RWZVX0I2WExQNy1Ha21aV0FNWWVUb0FacnFLM01rUWRudjBCdGJpbGxCVUx3dl9KMEtZb0pyYURCTG1iWW5xUmNpaDlnc0lsMVpldmV6QQ?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 19:18:51 GMT",
-        "snippet": "Nvidia Blackwell Chips Turn Up at China Site Tied to Alice Huang&nbsp;&nbsp;Bloomberg.com",
-        "source": "Bloomberg Tech"
+        "title": "Rupee rally takes a hit as AI trade revival dents shares, currency sees weekly dip - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTVpnbGF5MDlLb2hLcjBEWnM2ajc3TkQ0R0tmYy1ZV2lMU2NpeEMtdG95djVVcDVFY3dZMmxRSjFPT19sWDJNeDNCcTJyLVJYelprdFNIdkNOQTV0NG80VjV3bTVkYXhBb3JWY2ZydEJsbFVMUll0Q3lkZVAyWWkwY0NNV3lVcll6YzVqcDU2SGZma0c4cm5WR2ZSLVlTekx6LUgwUGlWTWNuMlBXeEhrQTIza3Q4TTBC?oc=5",
+        "pubDate": "Sat, 28 Nov 2026 04:46:19 GMT",
+        "snippet": "Rupee rally takes a hit as AI trade revival dents shares, currency sees weekly dip&nbsp;&nbsp;Reuters",
+        "source": "Reuters Tech"
       },
       {
-        "title": "Thailand to Ban Export of Chemicals to Myanmar Rare-Earth Mines - Bloomberg.com",
+        "title": "US Black Friday online sales to cross $13 billion, Adobe says - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPU2loNkhNMG01Y25zc2J6ZzlvOHNwS1VpVko3MDBMeF9CMFpTVGhFR2VDSmlaY1UyS25Tam81eGdHSlFid1lVajIxTFVPWWt6ZzQ4dW9UaEw3TFRZR3NzMi16SEJSdDdqLW9IMVdsYkgtQTZYTl9mQnlYLUh6T0dSV1Z4ektOMjlKUC1MUU0xbGlmVU15VUNndVgwNGlWc2YtNWs3NzhhTTJnUmhOS050ZnBla2RiT2Nn?oc=5",
+        "pubDate": "Sat, 28 Nov 2026 00:06:00 GMT",
+        "snippet": "US Black Friday online sales to cross $13 billion, Adobe says&nbsp;&nbsp;Reuters",
+        "source": "Reuters Tech"
+      },
+      {
+        "title": "Thailand to Ban Export of Chemicals to Myanmar Rare-Earth Mines - Bloomberg",
         "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSFVwY2hVU0UzZFJ3ZUdnZnpVYTV3bk5iVFZpNW1CTHBpR0xKS0trbTl6VjhCQkhSTzVIa2FrTUNJYzZybFBlUFV2NjEtZWFkbW5BbzFybmpoX1E2YWlwelNuQ0JXbW5iNG9tY0dvM3Y5NjNEN203czF4WmhxRVhqb19xc1U4dkIweWMwOWF2YVowYnBfcDl3THdoWUhhT01GZ1N4alp4NzZMenJRMVM5OUpyOUU?oc=5",
         "pubDate": "Sat, 28 Nov 2026 09:38:43 GMT",
-        "snippet": "Thailand to Ban Export of Chemicals to Myanmar Rare-Earth Mines&nbsp;&nbsp;Bloomberg.com",
+        "snippet": "Thailand to Ban Export of Chemicals to Myanmar Rare-Earth Mines&nbsp;&nbsp;Bloomberg",
         "source": "Bloomberg Tech"
       },
       {
-        "title": "Poland Signs $300 Million Palantir Deal to Use AI for Defense - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNHNjNXhjcl81Z3N5aTFkZV9HcXgtcEZkclJXUXRoNE0tSFNEWjJ6TXFEVnFWWExOTDExUURUajlPUmxGN2dNeWlYVnBRcFVTSE0wYUxzWlg5S040alZSZ3dqOXlETDR0dG96VDljQndPWGNEXzUtS1Q2SHgzRklwbXEwN2dSQm9mY1NoYldyVWgxUTUyYlpfSno3YzN4T0RhWkFvR29yU1dsQjVUTWRrNw?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 15:58:11 GMT",
-        "snippet": "Poland Signs $300 Million Palantir Deal to Use AI for Defense&nbsp;&nbsp;Bloomberg.com",
-        "source": "Bloomberg Tech"
-      },
-      {
-        "title": "OpenAI Says Apple Pressured Suppliers to Shun Its Devices - Bloomberg.com",
+        "title": "OpenAI Says Apple Pressured Suppliers to Shun Its Devices - Bloomberg",
         "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPV0xaWXJoMk5iSnR5QTZlS2ZUeWNxZlVmQU9NZEs4TnpYVWRGYWdoeW1yWVdlNlUxRDZ2QmZtbVJncGxJUW5HcjBrbzFISUJKYkxGVzJmN2NvWW9QeWtmNkVOTHBpNkZBYXRwdjBOUjRyeDBHMWplZmQ4YUx0cjNMcE9naVV4bzZuSlVBZTB4WHg0RUlsZkRxLVdobWpUUFlUbmNVYkxMX3ZPQlQw?oc=5",
         "pubDate": "Fri, 27 Nov 2026 22:44:24 GMT",
-        "snippet": "OpenAI Says Apple Pressured Suppliers to Shun Its Devices&nbsp;&nbsp;Bloomberg.com",
-        "source": "Bloomberg Tech"
-      },
-      {
-        "title": "United Fidelity Shut in Biggest US Bank Failure in Two Years - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM25wZVJvWGxOdGd3a0hjTUs1d1g1SFhsSThpUlptWlpDektzQklqUk4yWU9JbTVlTjJVbUJIMmthWkFOWlFWUWhoOW95X2VpOFhTeHh6cUtvclNDVTdGM0pyd0kwbHlQZHAyVkI5aEs4aEJXUHhpY0dBaGlGM3VmRGlOaVNza0xZNXZNamxCWmFvbHExMVF0SEtWX1NQVkdSb0liZ19raHN5ZkVvLVdXUWxHNUhQdw?oc=5",
-        "pubDate": "Sat, 28 Nov 2026 18:56:52 GMT",
-        "snippet": "United Fidelity Shut in Biggest US Bank Failure in Two Years&nbsp;&nbsp;Bloomberg.com",
+        "snippet": "OpenAI Says Apple Pressured Suppliers to Shun Its Devices&nbsp;&nbsp;Bloomberg",
         "source": "Bloomberg Tech"
       },
       {
@@ -256,6 +235,34 @@
         "pubDate": "Fri, 27 Nov 2026 21:38:27 GMT",
         "snippet": "EM Asia Stocks Set for Weekly Gain as Markets Regain Footing&nbsp;&nbsp;Bloomberg.com",
         "source": "Bloomberg Tech"
+      },
+      {
+        "title": "United Fidelity Shut in Biggest US Bank Failure in Two Years - Bloomberg",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM25wZVJvWGxOdGd3a0hjTUs1d1g1SFhsSThpUlptWlpDektzQklqUk4yWU9JbTVlTjJVbUJIMmthWkFOWlFWUWhoOW95X2VpOFhTeHh6cUtvclNDVTdGM0pyd0kwbHlQZHAyVkI5aEs4aEJXUHhpY0dBaGlGM3VmRGlOaVNza0xZNXZNamxCWmFvbHExMVF0SEtWX1NQVkdSb0liZ19raHN5ZkVvLVdXUWxHNUhQdw?oc=5",
+        "pubDate": "Sat, 28 Nov 2026 18:56:52 GMT",
+        "snippet": "United Fidelity Shut in Biggest US Bank Failure in Two Years&nbsp;&nbsp;Bloomberg",
+        "source": "Bloomberg Tech"
+      },
+      {
+        "title": "Musk Says Google Interested in Renting More Compute from SpaceX - Bloomberg",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQbFJ0a29wVGQ1VlhSZ3VqUVZndmRaMVQyY1RVUHNvXzA4aDA4OUt6aUlSZGQ0VjZDckl5OWF4cVRaYzdUaHZVV2c2dEdVSUh6bG81ZWZTUGZmTDlpVXBZdG5EbHFpZy1yUXZSeGdsbXgyZDRrRTlOTDZGWk0yRXFqdmJPellfN09hRFI1elV3RDcxaDgzQmRmNmh4M1VRLVdDc2NUTzYzZExqRUFtLThLOFp5bWw?oc=5",
+        "pubDate": "Sat, 28 Nov 2026 12:41:48 GMT",
+        "snippet": "Musk Says Google Interested in Renting More Compute from SpaceX&nbsp;&nbsp;Bloomberg",
+        "source": "Bloomberg Tech"
+      },
+      {
+        "title": "Trump Says SEC Plans to Mandate Use of \u2018Super Intelligence\u2019 Term - Bloomberg",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMTJ4bkdSRVFtRVdlWTA2WU5zYWJNeFZXZERTeFdNNGtPWW84RFRoQll4T3lCa2JOUEVfbWRueXp6QUQ5VV9qS2I1anlhRk83UXZYZkNiamEtRU55LUdoUlVFemtfYWI1a2xlekxLT0Nkdl9uc25sRXNlNzl0dmxVdG9jLWlIc3kyNllEUkVIeFhnNS12NXl0enlmaUdTN3ZGZEF0ZVpsQWctbVFjZTMxR1dycw?oc=5",
+        "pubDate": "Sat, 28 Nov 2026 20:38:25 GMT",
+        "snippet": "Trump Says SEC Plans to Mandate Use of \u2018Super Intelligence\u2019 Term&nbsp;&nbsp;Bloomberg",
+        "source": "Bloomberg Tech"
+      },
+      {
+        "title": "The AI trade is faltering. Analysts like these stocks that don't depend on the technology - CNBC",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPRlY0QmtsdG9RMGVlV0VFS041c1Y3NUtOSTJrZ1hvNTA5VmVtWmtaZ2JSenVfNUhBQ3A2R093T3lyR3ROZkRRcEZmMGlMZ0tEdWw0dTBhVHFzVVBueTJnNmRTeEo5WWttd05LV0lBc2diN3FvMjMybGJuaTJJdXJkU2tn?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 12:22:40 GMT",
+        "snippet": "The AI trade is faltering. Analysts like these stocks that don't depend on the technology&nbsp;&nbsp;CNBC",
+        "source": "CNBC Tech"
       },
       {
         "title": "AI is tackling one of healthcare\u2019s least glamorous problems: The staff rota - CNBC",
@@ -279,17 +286,10 @@
         "source": "CNBC Tech"
       },
       {
-        "title": "OpenAI countersues Apple for stealing trade secrets - CNBC",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOanQycFJEajNxdE50c0xGTkpDeGlsaUFUdDJZaXhWZU1vTEJSRS1Zc1pPZ3RrX19oUFRCMVhPdHkxWF9QYnl3YV9uZExBOExFWXk2SUpzNmFGd01hM3ZMUWNyckhTdzc4d1Rpb2g0NURNZjZMWTAzTlF2QjRCZW1qbzFqbHNnblh6LVFjUjlJdUVVSE5oN3NZcXJmN3FGR0t00gGmAUFVX3lxTE54U0ZaVnhJdGtVLTYwTmxSSzRqY2dRdFRxZE1jc0xYdFVzRWNmMDgxZ2tvSkNzMUI1T2pFaGNEVmxVQXBTTm1YczNKU1hjMG1KTTBmbUM5SjhxMmZ2UVA5SU85NHd6ZGZSQU1Qcl9PelVDNFdNVXVXdlNsdHZkcl9mZkxRVDRIejJlcGtmVENUS2pBVkduZEVHcGJTUkp2M1RKZlJ5R1E?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 18:56:49 GMT",
-        "snippet": "OpenAI countersues Apple for stealing trade secrets&nbsp;&nbsp;CNBC",
-        "source": "CNBC Tech"
-      },
-      {
-        "title": "Jensen Huang's return did little to ease AI jitters. We used the weakness to buy - CNBC",
-        "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPcGVpMG9hdjAtT3RHYnpST1ZxNXBOd25ROXdNZWx0WXhwOVlETDdhUklOeDZvOHR5ZzZQd3RoNk8wRVBnc1VRNzdIQk0xSTZmWjlnZDAwOFV5Sk56MFlxbFVSV0NZVXNCbkJ2MlR4TE5kdDAyMW5qelFBLWNyb1Y1ZW5HQXVzNDhRWW1obG55R0Vrb3ZpYjF2ajBDaUFCZUhscDQ1VW5iTFpfeHNoeHVHSkstbk53RXV5ZjBBQ2JpMU0?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 18:46:20 GMT",
-        "snippet": "Jensen Huang's return did little to ease AI jitters. We used the weakness to buy&nbsp;&nbsp;CNBC",
+        "title": "What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead - CNBC",
+        "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZHAzRTZWNDduNTh0MHlaRU5RMXREdkFmdEdEc2lDczhnaGtQOGNXN2w0U1M2ck1MSm1iODhWTE5keC13M0FDNWZxY29LbnZrZDRXbUlOZEhaM0tMTHR3UmxtTG1SU29xUHZ0ZnBLUmx5amZEUnVSb0J0QW9LV2JLWnc0Y0dGZHFoaDVNc3ZYckNaNms?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 18:31:17 GMT",
+        "snippet": "What Jensen Huang says next week is pivotal for the AI trade. Here's what's ahead&nbsp;&nbsp;CNBC",
         "source": "CNBC Tech"
       },
       {
@@ -300,31 +300,10 @@
         "source": "CNBC Tech"
       },
       {
-        "title": "Police reportedly turn water cannons on protesters outside Meta offices in India - The Verge",
-        "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV0xwbUhxcHQ4eXJYWkhFWmtodVZfRmtGNzlnQWxzMVl6MFlLZVlFRG12eTlhbGxUbDFTVWJJb29uNmFDeGVGOFVEN1ZBc1BQQXBIM1U2TTZTRFBPSlA1UFd4TjJjNGVMSkxVVWJiSHMzRUhVTV9VWUU5R3owSjZIeTVCLU5aUVp6MHU1UFA0SXFkMGdodUtYek9wSG5BZDI1TFM2X1pncm1YWmdfdFRCT3dfVGtYUEU?oc=5",
-        "pubDate": "Sat, 28 Nov 2026 16:04:47 GMT",
-        "snippet": "Police reportedly turn water cannons on protesters outside Meta offices in India&nbsp;&nbsp;The Verge",
-        "source": "The Verge"
-      },
-      {
         "title": "Here are the best Black Friday deals you can still grab for $30 or less - The Verge",
         "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQOVQ2R0ctdTl6bWpKa3dUbzdwdVp4WTNMSGxQdkZlMkVaSFpXV2tQMjlvREYwRkVXcEd6bWFycl9WRFJjVDRqLWFaMVNqaTFmN1JjZ0VIVkZ4cUhSLWlZbUdtZmRNM2M2WVF6NW92YjRaZU5aSGt4YkR0VnNNSng2a2trM2dfdWxNeU5SZEhISlBkNTg?oc=5",
         "pubDate": "Sat, 28 Nov 2026 14:03:00 GMT",
         "snippet": "Here are the best Black Friday deals you can still grab for $30 or less&nbsp;&nbsp;The Verge",
-        "source": "The Verge"
-      },
-      {
-        "title": "Samsung is testing a feature that changes the angle of photos you\u2019ve already taken - The Verge",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44V3N4Znd1YTJqZUdzcGpvNXppaTdkaU02TVdwRkdoai0waVlpSzhvOTl0Z0ctcUlvbDdUZHI1NUZ6TmIwLXdwelV0NnlGWk51ZVFCcjMzWE9MZFdJR2NLT3JVTkUzcTh4dVd0RTdFNzVGM3c?oc=5",
-        "pubDate": "Sat, 28 Nov 2026 18:54:58 GMT",
-        "snippet": "Samsung is testing a feature that changes the angle of photos you\u2019ve already taken&nbsp;&nbsp;The Verge",
-        "source": "The Verge"
-      },
-      {
-        "title": "The absolute best Black Friday deals you can still get - The Verge",
-        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOXNHdzNSN3R1cWxaYW9vSElwUXBfb1lpWFRkbnNrbWdyWktzaGg5alNzMEw2c0dxVWE0WnZDd0Q1M1lXOEN1LXhGSzJsd05hWnVQM193QkpsVDh5eHpWSFFsNjBzQlcxX1NMNXMyTFY5ZTFVNXZQdm5PbnFkN2tSRU85OTd3LXBEWklXWlE4WlZncURrSDJhSQ?oc=5",
-        "pubDate": "Sat, 28 Nov 2026 03:28:00 GMT",
-        "snippet": "The absolute best Black Friday deals you can still get&nbsp;&nbsp;The Verge",
         "source": "The Verge"
       },
       {
@@ -335,10 +314,31 @@
         "source": "The Verge"
       },
       {
-        "title": "Android\u2019s DIY widgets are a bit of vibe-coding fun - The Verge",
-        "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWk1pTjdCcDZwUlNKblY0QVRUOHA3VEtINDM4eVB4ei1GSDlISkwtc1JUYU1CcVo3TWpyWWNibDJRWHZMNFhRamlmNmYyXzNQbkdGbDVuRk9yQXNVdTlnRi00Z29ja0pPYXZPZkxYYzZmTlNNOE51TWZzaWRGeFpmOC14UWFpcFJ0enc?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 14:00:00 GMT",
-        "snippet": "Android\u2019s DIY widgets are a bit of vibe-coding fun&nbsp;&nbsp;The Verge",
+        "title": "The absolute best Black Friday deals you can still get - The Verge",
+        "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOXNHdzNSN3R1cWxaYW9vSElwUXBfb1lpWFRkbnNrbWdyWktzaGg5alNzMEw2c0dxVWE0WnZDd0Q1M1lXOEN1LXhGSzJsd05hWnVQM193QkpsVDh5eHpWSFFsNjBzQlcxX1NMNXMyTFY5ZTFVNXZQdm5PbnFkN2tSRU85OTd3LXBEWklXWlE4WlZncURrSDJhSQ?oc=5",
+        "pubDate": "Sat, 28 Nov 2026 03:28:00 GMT",
+        "snippet": "The absolute best Black Friday deals you can still get&nbsp;&nbsp;The Verge",
+        "source": "The Verge"
+      },
+      {
+        "title": "Samsung is testing a feature that changes the angle of photos you\u2019ve already taken - The Verge",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE44V3N4Znd1YTJqZUdzcGpvNXppaTdkaU02TVdwRkdoai0waVlpSzhvOTl0Z0ctcUlvbDdUZHI1NUZ6TmIwLXdwelV0NnlGWk51ZVFCcjMzWE9MZFdJR2NLT3JVTkUzcTh4dVd0RTdFNzVGM3c?oc=5",
+        "pubDate": "Sat, 28 Nov 2026 18:54:58 GMT",
+        "snippet": "Samsung is testing a feature that changes the angle of photos you\u2019ve already taken&nbsp;&nbsp;The Verge",
+        "source": "The Verge"
+      },
+      {
+        "title": "Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday - The Verge",
+        "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONDJDSTlYOVhzbWV3cmpIUjZOS09QajN0NWd5Q0w3am1uU0d5cEIxZHAxVU5JUk5seElUSExVSWdjcGJEcWstNXJOclF6VllHczYxQ2F5VmhfY2E3c3VfWC1kSTQtQlJtYnM0ZVFsWFo1NEtmLTFnM29LZUJrYU9PMGJFbjlwQQ?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 17:12:12 GMT",
+        "snippet": "Disney Plus, Hulu, and HBO Max are all over 50 percent off for Cyber Monday&nbsp;&nbsp;The Verge",
+        "source": "The Verge"
+      },
+      {
+        "title": "These Cyber Monday deals help take some of the sting out of buying a laptop - The Verge",
+        "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTFpsdU01OVpiSXNxc1JkOWpRQlY5QzVXLVBWZUl2TE9URXloNEdwcHY1ZE1udHVicWNvSk5qYlBaY0hZVmNtUy1Ia0dmT3hZcFhzcm1oWThqTlpYQlMwVFNGVXNBSi1acklCb1ZFS1dDS0dNSzh2aFRTY0xPMm1EVDF0aTF6SjM2WlA3a1J3?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 17:53:06 GMT",
+        "snippet": "These Cyber Monday deals help take some of the sting out of buying a laptop&nbsp;&nbsp;The Verge",
         "source": "The Verge"
       }
     ],
@@ -351,17 +351,10 @@
         "source": "Reuters Banks"
       },
       {
-        "title": "ECB may have to raise rates further as inflation stays above 3% - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWjZWeTZiZjhicmk5NDhSTG1DUlFOTTJ6eExNcUNab3JiTTlHemhjZ05sc05Fb3g3dWVGbmlQRGJZZzBPV3hOS3R1cVlLOExWU0QyQlBFSVpFV1hmSXRPcTJMX09pNldlRXpXNFJSRkhtb2ptWERxR0Q5VUQyX3hORnZ0X1BUSElKTG0tSVVFOFEwbG9WZjZJQ012V1Q1ZU9vdi0tTEQwTXE0Q1hBTkE?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 13:15:43 GMT",
-        "snippet": "ECB may have to raise rates further as inflation stays above 3%&nbsp;&nbsp;Reuters",
-        "source": "Reuters Banks"
-      },
-      {
-        "title": "Canadian dollar holds on to weekly gain as investors bet on December rate hike - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNZDMzeEhGMS00MUM4bVRWVHg3YzBnczVQRzEwNHJDMGJCbFZtQkZtUktrSl8xUTF5UkpyTmVKWjBTdkg3Mno4QW1TRW0wSG0tTUFnX2doZWt4dld1MlJQYzlmMHR0UjgzajBuZl9DYkhhYWtWRmVBSGNsa2xON29YdFR6VmNCOEhsX3FRLXdLTWw0RnZXVXRMTTZMRGdfa21KSnNXb1lxMnpJOGxRMGQ3NFpZTQ?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 19:21:23 GMT",
-        "snippet": "Canadian dollar holds on to weekly gain as investors bet on December rate hike&nbsp;&nbsp;Reuters",
+        "title": "Emerging markets will overtake developed economies by 2034, report says - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOQkp3VHJWQjJlbzJpSFV0MmxFWXhFcjRxbFV4OVdxUmgzdU1EbUpyVGRaZG9HMjZPRVp1bG5VU21QdFpBRko1d1BUZnZqejlmLWhZR1pkODduQVVMWXRfOVlaLWh1VGdKQ3V3RjNNMXRGdWdwZmpvUzNtbHdFM0FXS3k5VmhvQ3ZQUmVxOUNLMXNKUW1HUTIxNFlMN1Y2MEptLXF3TTJCOTZ1NVB1NGYxVXNzX3FiZlBCakE?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 15:04:12 GMT",
+        "snippet": "Emerging markets will overtake developed economies by 2034, report says&nbsp;&nbsp;Reuters",
         "source": "Reuters Banks"
       },
       {
@@ -372,59 +365,66 @@
         "source": "Reuters Banks"
       },
       {
-        "title": "Turkey's capital markets catch cold from funds crisis - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNS3lROFVRYjM4YU8zM0VfZjVwMEVLZC1oNWtyUmRzZThnYkNwa28yZlNMRDhBaHAwMkdfQ0lObE1ZSjZEb1dMNzdORFdBSEI3aXZpRl9Rb2xOTEI2SklOellmVHVlVG1qT1BMM0JKdWhpX2NyRWowOVoxTnA4TnVOSDJuTURmd0xHR3VKakhHblU0M3NwVGpZQ0JZU0swbmZtcUxR?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 14:29:51 GMT",
-        "snippet": "Turkey's capital markets catch cold from funds crisis&nbsp;&nbsp;Reuters",
+        "title": "Eight countries urge Palestinian Authority to hold elections by early 2027 - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdW5WWDBYMTVYNE5hYUdseDZ5U09jbmFVd2JUMFhHbXdKeGpnR0RwMWNidG83MEg2dkpWc1p1T25nVzdDQnNCNUc2TGFsUlh3STB0dDJfdU1KU1M2MnhfQlpKMUhPVXZKQUVsWEoxRnJRUkVNRnRhSUJFTEU4Z01ET0ljWGFvb3JVVlFUcjJGVURaNW5TWkRhc2ZLTS1RNFY1OGMxXzVyWEI5NkJYaWQ5TnRlZUtYWUtXMUxlaWRFZ1lDUjlL?oc=5",
+        "pubDate": "Sat, 28 Nov 2026 19:30:30 GMT",
+        "snippet": "Eight countries urge Palestinian Authority to hold elections by early 2027&nbsp;&nbsp;Reuters",
         "source": "Reuters Banks"
       },
       {
-        "title": "Britain's FTSE 100 posts biggest weekly gain in eight months as miners, banks rally - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSFRCSGhuNWlueUFObDgwZDBGenpUODhVdkhrQWtra2lxOWdNVldJZXNLVnRQNldMVTdaTmtRNUNjM3hndjJRYmtUNXE5c2p1TmMyaVVZY1M1a2dSX1Bfbm00ck8zamF0SkVUc0p2ZkM0Z0pfVVIyU0VzeU5vYklZRkxDUnBxZ3cwbktSQmROQVVacnlWekpNY3hLS2IyampaZEJPMFJ0X2dIQQ?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 17:16:14 GMT",
-        "snippet": "Britain's FTSE 100 posts biggest weekly gain in eight months as miners, banks rally&nbsp;&nbsp;Reuters",
+        "title": "Brazilian markets rally after Lula taps Bradesco chairman for finance chief - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVFRwQWxfcmJJYjdURlh4dEJ6bHRBMXdvZUt3Ry0wMGRmMDduc2N0NXVleHBaSWtFbENkbzVkSjRCMDNrUlp5LTdtdHd1WHBfZ044QllESlc1eTdRLTZCQ1NOTHo0aDVJX2xoeDRxOVZPSGxhdVYyOEZPT2w1eDBkZ0RlWUowdC1DWW52Wl85eEYtTHhNb1ZkMENTVmdzdHRTcEluMTZnSU9QSFF2c19rQ3Z0QXBoS3RoS3AtYy0yUQ?oc=5",
+        "pubDate": "Fri, 27 Nov 2026 21:10:41 GMT",
+        "snippet": "Brazilian markets rally after Lula taps Bradesco chairman for finance chief&nbsp;&nbsp;Reuters",
         "source": "Reuters Banks"
       },
       {
-        "title": "Trump\u2019s AI Gambit Fuels Wild Thanksgiving Week on Wall Street - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcFBtQzZXcFliTUQ0S3RaX3ZmZ1dIYlZxT3c2SDFHSElpVzdFajZ3TFRSUG80MHRHZURmankyTFdBMGNrRkZUZzZ3NHRUc2pYUGpJNGtRSTVHc0lHNExhaE10WF8yRUpNUVhaUTk1ZW9WaWdLa3RPem5WTDVIT0g1RlY1RldiWm1vd1ZvajQzaWNnSW1ldlF5SjV5VlBsdm91Mkx2UWs3eXh1cDEyRm5MMEl3?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 18:43:36 GMT",
-        "snippet": "Trump\u2019s AI Gambit Fuels Wild Thanksgiving Week on Wall Street&nbsp;&nbsp;Bloomberg.com",
+        "title": "Israel to seek death penalty for Palestinian in first case under amended law - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYXdheGFsRlAwR1htU3RiZXlJTkdtN2E4dmh6NGI0ZFhVV1kyTWlPMWt5cnZqTGY5aXlodGNyUTJ0cnRIRHV3aFhtTDdjYWo0UFBteV8wa1JZUHFhSHBtVnRiZXhoMmd2RmZ2cktmYWQyX2otQmt6T3lYcVZPZXk5RUhibFNvTUVqZkkyNjJ1UlN5Z2thSXA4SHhfQWRWc0p1eU9tcUpwcmRGZEQ1SDAyNXUxaGRUNUtQSUxkSQ?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 18:12:13 GMT",
+        "snippet": "Israel to seek death penalty for Palestinian in first case under amended law&nbsp;&nbsp;Reuters",
+        "source": "Reuters Banks"
+      },
+      {
+        "title": "JPMorgan, Barclays Left Failed COP Eyeing \u2018Significant\u2019 Opportunities - Bloomberg",
+        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNVGp1RHA4aktFQ1psS3QtOXkxOGR0N3g3RmhmZS1teW5rcnR2RldQSmM4X3dtZ1J1TlFsYnFVMTRNU1VoUnFGQVNLY1FoMUpOY1h1bTVvZ0V1Uk5YZzdSTHVnZ09HR1RJeUJBZkFwRjlZRnpsQlFsWnY5V2VldlFYVjdmUzl1d3BFcXlIT1RBS01FdlJFaWdlYkxybWE0X2oxY08xYkppTDB5V0RMa0V3emJuM0ZSSVU2?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 14:00:00 GMT",
+        "snippet": "JPMorgan, Barclays Left Failed COP Eyeing \u2018Significant\u2019 Opportunities&nbsp;&nbsp;Bloomberg",
         "source": "Bloomberg Banks"
       },
       {
-        "title": "Bitcoin Bounces as Optimism Returns to Markets After Holiday - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYWFrcmFmLV9SaV9CS3VndG9JeHhjek1zVWpxVFNudkFEVE1sQktUZGo1eXhGQ0xYZVpiVk15TkVmVTV1MDFzUkFqOUg1RUFXeDRRLUdxU1JPTl9PRi1jVndVT2d5SXRwNkhlMTU1WjlOb0xWWFZ5aHpCazRNVUE0MklQbjY4WUlGZjJ6SHM2NjJTWGQ5YVUxYlpLeDV1V0thMnBIQTAwVFBscl91ZzA2Zw?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 18:59:56 GMT",
-        "snippet": "Bitcoin Bounces as Optimism Returns to Markets After Holiday&nbsp;&nbsp;Bloomberg.com",
+        "title": "Binance Widens Stock Trading in Push Into Traditional Finance - Bloomberg",
+        "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQcmhFN2Y5dEJic2JrM3AycVU2RDRDX1hzZXltLU5UTFJxUVROVWlGaUxUcjhzbXkwMHpiNkZoTHVJRW5xZFd2WWtFaUZNS1dISTV2b08wWHg5ZzgwdGNnS1ljMmRrRkVkU2I4OHA2dkVqczN5Y3dPOGFDRkN6LUJKS1JWakpTbHNVVUNtSUstVDdMTWJrcmFJNjBVSUF2VDZ3MEJ4QXJmMHFjN3N3ZDlfNWlR?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 04:10:00 GMT",
+        "snippet": "Binance Widens Stock Trading in Push Into Traditional Finance&nbsp;&nbsp;Bloomberg",
         "source": "Bloomberg Banks"
       },
       {
-        "title": "Banks Facing Bond Price-Fixing Trial Agree to Pay Over $400 Million - Bloomberg",
-        "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRUxLeThxUG0wMmxmVjhBWU9nS29MOXJCZjh5cnRXSEh2Q0pvTkxadlpZYkhDV3ozcTROeXJtNUVuREZnWGsxNkI3X3RrOGxjNWdTcjBDX0c2eTBtam9YaWEtTDJEbzZMVHRHdTQzM1hoR1pDZlNQb0FjenlpbTBrNzg4LTBYaDlIQTFEZUd3WENNUjJUNW9IbzJjSTl5a2J5djJYMEZPQUFwVHhhaHBWRjVNdklrekQ5?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 16:56:41 GMT",
-        "snippet": "Banks Facing Bond Price-Fixing Trial Agree to Pay Over $400 Million&nbsp;&nbsp;Bloomberg",
+        "title": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks - Bloomberg",
+        "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSFF0a1JMSzd6S0h6Ull2bUUxSmlfTW5NTnp3UnFrRmN2V3ItUnk5NTFuWWtHNlJwMVNMN3NmQkFLVUlqN2pTUmNrY1B6X0p3NkZIcGx3SVhHWV9vV1pnVUsxdEFfeGJJTUotMm4tTDVXUnVKNjNvdVduVF9rUjc1Mjl2TThOaGlPUlZtMXZSOXZsZFU3dHNySF83ZXo0NGpneGlwZWZPbW5sMkRla1FoQlluNW8?oc=5",
+        "pubDate": "Sat, 28 Nov 2026 10:00:00 GMT",
+        "snippet": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks&nbsp;&nbsp;Bloomberg",
         "source": "Bloomberg Banks"
       },
       {
-        "title": "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPd2ZFa0FGcTRjb19HbGxhWGxZc05LTXQ2WUJDTTQzc2hYNGVrbE5GQWtlcERpWGdVZmptNEFUM0ltY0ZobVhoaVo1Qzl4ZTFuNlBDSXFNaG9ETXFDOGdYSGppVVh1cW10TFJ5RG9sVVNYZmUzMHk2VlROMG9yVDM3UzRtM1VSbXlaYWlSN01McUlncVljREZvOGY5UzZaSjc3R3MzdWJUOF9oS3ZLU2c3bmV0MA?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 21:01:23 GMT",
-        "snippet": "US Futures Rally as Tech Rebound Gains Momentum: Markets Wrap&nbsp;&nbsp;Bloomberg.com",
+        "title": "Trump Turns the Tide to Score Early Wins in Defamation Lawsuits - Bloomberg",
+        "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQY2h6RXZCdWlYdXRUZG9nWkc2MVFQVzd2V0diTmh3Zks1RGhPYjExN2xGcFhYaWJwQ2MzZVNiYUdXN1piYUNKTldtajc2NXZtaHZITlg0T0NXMDhqS3BWYkxpbkl0SGtCZVppY0UyWnFNUmpzdGo3Qk8wUkZpT29hRTZWOW1xYzNCUVRGYTV6QUtCa3lPV1YtNEttdU95N3o3Rnk0eDFBcFVGRzlFLTNwNw?oc=5",
+        "pubDate": "Fri, 27 Nov 2026 23:09:40 GMT",
+        "snippet": "Trump Turns the Tide to Score Early Wins in Defamation Lawsuits&nbsp;&nbsp;Bloomberg",
         "source": "Bloomberg Banks"
       },
       {
-        "title": "\u2018Dollar Storm:\u2019 Greenback on Track for Longest Winning Run Since 2024 - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaTMxYmtFZU1EY2V5cnI0bjdLb2JDQTJra2dYcF8wUWg2dVk5elQtVHotdmx0cVI5X1pfQ0tQekM2Q1N5ZUpLY2FyVkV1eTZoX3plTFBTa0hadTczdXAyTGs1VUZMaEhqRG5mTHpTU0FMOFJJcXJqc3RkbWpZR1VxQ2Q2SlFKVGotNXV2MEtpRWdqdHBacGZRdEtIUHRVTUVydnF6eFFoNF9ZRW5OY1NqNG5VX1JzWlF4U0E?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 19:41:11 GMT",
-        "snippet": "\u2018Dollar Storm:\u2019 Greenback on Track for Longest Winning Run Since 2024&nbsp;&nbsp;Bloomberg.com",
+        "title": "Trump Says SEC Plans to Mandate Use of \u2018Super Intelligence\u2019 Term - Bloomberg",
+        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMTJ4bkdSRVFtRVdlWTA2WU5zYWJNeFZXZERTeFdNNGtPWW84RFRoQll4T3lCa2JOUEVfbWRueXp6QUQ5VV9qS2I1anlhRk83UXZYZkNiamEtRU55LUdoUlVFemtfYWI1a2xlekxLT0Nkdl9uc25sRXNlNzl0dmxVdG9jLWlIc3kyNllEUkVIeFhnNS12NXl0enlmaUdTN3ZGZEF0ZVpsQWctbVFjZTMxR1dycw?oc=5",
+        "pubDate": "Sat, 28 Nov 2026 20:38:25 GMT",
+        "snippet": "Trump Says SEC Plans to Mandate Use of \u2018Super Intelligence\u2019 Term&nbsp;&nbsp;Bloomberg",
         "source": "Bloomberg Banks"
       },
       {
-        "title": "US Stocks Set to Bounce as Risk Appetite Returns After Holiday - Bloomberg.com",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOWkJ0R2dQX1BpbGtNRlNncDF1aTdiMW9zNlJpQ2VXQXhvQV9aYkt5bE1HdXQ5cF9fYlNlNGFha1BDZkNOeDJrS2RkVk5UbmZaeW16N3RWZ19jUmhVYk5TLVY2ZUI3dkVVbUNhRkJMZXRMSVpuZks2SzAybFJPTGVhOXk0dFhWYTBadDlBamstd2FYaWlNUjd1VkpRRGpUdVEtaWJ2Z3d2SGNQTFpocjNLRTNoZw?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 18:29:09 GMT",
-        "snippet": "US Stocks Set to Bounce as Risk Appetite Returns After Holiday&nbsp;&nbsp;Bloomberg.com",
+        "title": "United Fidelity Shut in Biggest US Bank Failure in Two Years - Bloomberg",
+        "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNM25wZVJvWGxOdGd3a0hjTUs1d1g1SFhsSThpUlptWlpDektzQklqUk4yWU9JbTVlTjJVbUJIMmthWkFOWlFWUWhoOW95X2VpOFhTeHh6cUtvclNDVTdGM0pyd0kwbHlQZHAyVkI5aEs4aEJXUHhpY0dBaGlGM3VmRGlOaVNza0xZNXZNamxCWmFvbHExMVF0SEtWX1NQVkdSb0liZ19raHN5ZkVvLVdXUWxHNUhQdw?oc=5",
+        "pubDate": "Sat, 28 Nov 2026 18:56:52 GMT",
+        "snippet": "United Fidelity Shut in Biggest US Bank Failure in Two Years&nbsp;&nbsp;Bloomberg",
         "source": "Bloomberg Banks"
       },
       {
@@ -435,13 +435,6 @@
         "source": "CNBC Finance"
       },
       {
-        "title": "He fought the Education Department \u2014 and won back his student loan forgiveness credit. What other borrowers can learn - CNBC",
-        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVkFtcG04U2NNcnFCOVVSSVNsXzd5UDdlSXRjYU5rc1pmLVRiRmozZG9qN3lray1IeVJNMEg5dXpKWXVQUG9maEdFRWkyWkQ0Y2hvNFFvLUw0YWFMdm44SzI5WXJrMUUzY3FNZVZLaXQ0Z1owTUFJRm5QNVh2ZzRUaFpWU2hqSWpzZU1nWE13ZknSAZYBQVVfeXFMTkdLUlMxc3FhaFp5Zk5WWjh1VHU4VG80R0QwV3l6Skt3VGtNY3lvTzBZQlhWVjhHUE1pSU9taGJoSGJGT1FWd050TWVmS2cyMmVHZ3ZkS2FTekJCTXVZX0E3Q0liMVp6MFRlcnBPN3pEWm9MWVVjZkE4Q2lsZkFDcGNNSmx6empqQjZxTlBHdldXd0I5U0lR?oc=5",
-        "pubDate": "Sat, 28 Nov 2026 14:30:01 GMT",
-        "snippet": "He fought the Education Department \u2014 and won back his student loan forgiveness credit. What other borrowers can learn&nbsp;&nbsp;CNBC",
-        "source": "CNBC Finance"
-      },
-      {
         "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50% - CNBC",
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbmJxbHd5UnRjMURSQ2hqd3dKLTBneEc5eXJXaVA4Q3E5dWE3OFhsNGVCZ3pDdWVWcmpxLUtzSVg0ZnVZQ2VhLV9jUWw4UFNOZHAzcVJhcWgyY1c5V1U0cEFfTjYxWkNORkJvVEowc2VRR2sxa28xcjhHZUlhTFRldNIBhgFBVV95cUxPbktWU0M1eDdxVzFQTi13WWhVOTQyRzZwUGxLblRGRWo3OGYzVWo0ZEpjeHJ1MmFQQUk2U0thODZSM2FqRGxoLUpmd19xUndhYXpabHozbkRDYTRvYjZVX1RqMVFCWUxTZzdCMVhhYnRmZVJvbU9VVWJuUWR5WVFXbkJ4NzJUUQ?oc=5",
         "pubDate": "Sat, 28 Nov 2026 21:25:53 GMT",
@@ -449,17 +442,10 @@
         "source": "CNBC Finance"
       },
       {
-        "title": "New car prices are at a record high. Here's where to look for deals - CNBC",
-        "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE11cWx1TDNOU09JS25TcGtOZm9GYTFSSm1TTldHajN6RnUtN0xUNWMzaFlUWmNvbE4xYnhQb1VDRkF3aXlQWkpmbXZtRlRyUE1pWGhWeTVTQmZBU1ZTNDdkMTd4eUNVcVliMFFuV3JIMnhuZzRuOUgzNdIBfkFVX3lxTFBQZ01pQkh4TTlWMFBlVERFSDRJM0dCRUNmQ0xmcWlfbzFYSGdaeDVzQk9seHNKdElDZGwxTUk0SVo4cGhVc1UtYVhtVkUtRlpJa2hyd2ZKdmxTU2FsalJTcElUT0d1NXJ5U29vODBkUHdvN3hzSTNJeU8za2d5Zw?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 13:15:01 GMT",
-        "snippet": "New car prices are at a record high. Here's where to look for deals&nbsp;&nbsp;CNBC",
-        "source": "CNBC Finance"
-      },
-      {
-        "title": "EU leaders fail to break $1.7 trillion budget deadlock as political pressure mounts - CNBC",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1JTExYRjFKTVJtem5nZEppQndEeHdydkttWFZMUmUxZVpJakNBMG1oTHBNQnVvTUZfcFRiT0FyaDdoMUJNVmdEMmRhVzNUNzBxLUNJT2hXbjZmV01KeE00dVp2S3NYb3lpYVRlemlaMHBlM1XSAXhBVV95cUxQNmRuQ2c5alVNRXc2VFJfS1o3eHJDZ0haOHEtOEdGRFQ0YkxaLUlmVVhLLWZobzk1ZWdqSUNzRmJwVmpaR1h1NU9NNmxlVmtyLWFSVy1ERThuNFJCWlYzSEVwTGdmUHl2QXJodHZITG1zQWlpeE00aDU?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 14:12:55 GMT",
-        "snippet": "EU leaders fail to break $1.7 trillion budget deadlock as political pressure mounts&nbsp;&nbsp;CNBC",
+        "title": "He fought the Education Department \u2014 and won back his student loan forgiveness credit. What other borrowers can learn - CNBC",
+        "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVkFtcG04U2NNcnFCOVVSSVNsXzd5UDdlSXRjYU5rc1pmLVRiRmozZG9qN3lray1IeVJNMEg5dXpKWXVQUG9maEdFRWkyWkQ0Y2hvNFFvLUw0YWFMdm44SzI5WXJrMUUzY3FNZVZLaXQ0Z1owTUFJRm5QNVh2ZzRUaFpWU2hqSWpzZU1nWE13ZknSAZYBQVVfeXFMTkdLUlMxc3FhaFp5Zk5WWjh1VHU4VG80R0QwV3l6Skt3VGtNY3lvTzBZQlhWVjhHUE1pSU9taGJoSGJGT1FWd050TWVmS2cyMmVHZ3ZkS2FTekJCTXVZX0E3Q0liMVp6MFRlcnBPN3pEWm9MWVVjZkE4Q2lsZkFDcGNNSmx6empqQjZxTlBHdldXd0I5U0lR?oc=5",
+        "pubDate": "Sat, 28 Nov 2026 14:30:01 GMT",
+        "snippet": "He fought the Education Department \u2014 and won back his student loan forgiveness credit. What other borrowers can learn&nbsp;&nbsp;CNBC",
         "source": "CNBC Finance"
       },
       {
@@ -470,17 +456,31 @@
         "source": "CNBC Finance"
       },
       {
-        "title": "Can AI crack encryption? - Financial Times",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOT1ZGUTg2NDZzVUQzb1NBVnNET0YtNDB2OWZEV25LWnNua05BMjh6dHQyXzRtUjJHNUZDdEFMOGk5Rkk1YVpBeUx4d3hSUTFzQzFmamlQb3o3bUR6dDRJdnJ6ZXJIdkYwTmRwamFIS3NuZXJwSGNzV25XMDdyNFI2U1Iwa2o?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 18:16:51 GMT",
-        "snippet": "Can AI crack encryption?&nbsp;&nbsp;Financial Times",
+        "title": "Aramex CEO on navigating Middle East trade disruption and finding new routes for growth - CNBC",
+        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9OVHc3QTlJNWtSNlNZRUpOcktjWTZ1czZ4dlpCZjJXQU5Gdk5iQnFkck9GN01LazV3Y092TDg3WGY5bkNWUkNMTm15cGJVT2tBMnhQOS1BNUw4aVVTSTRxeE9uc3hId2dQNHJ4aUk3d1I?oc=5",
+        "pubDate": "Sat, 28 Nov 2026 02:00:00 GMT",
+        "snippet": "Aramex CEO on navigating Middle East trade disruption and finding new routes for growth&nbsp;&nbsp;CNBC",
+        "source": "CNBC Finance"
+      },
+      {
+        "title": "Musk says Google is interested in renting more computing capacity from SpaceX - CNBC",
+        "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOVW43NnQ4b1RjWWJMaTR2Sm1uTGlJZFREQlNac0daSUJ1S2hKV1hTWTJwWWRzam9wN1lZdDR5dlQ1OG1uZl93V2xYenB1eDktWFJxakNoZnQta1JkeHpPSk5RaGlHOG41cW9QbzY3NE9UYTlvT1Z6ekZpM0FYcXZINXlWdWlOV25scUVwUHZoX3d5RW5mRlFpRVh2dENlTVZpTVdoT0p30gGrAUFVX3lxTE01aHBUMHB5SzRvWk5mMXgtNXNrM1JGTHNHMEl1YVVVVzFqcmoyT0xsaWdSMFNwNkhoeFFHcEtVRFdaZk0yZXdGUUVoTUVKQ01TLUtNMFpPbS1aWUxPMFhrZ3BoVVZ6dlZwZkRiT1lVcnE2U0l0bjdQdXZUZG9mUTVSVmQ1VndCVjdFTWlJV0hmV01yTU9RVkVFdzJQQXhZYmtYT050NFE0ekpVSQ?oc=5",
+        "pubDate": "Sat, 28 Nov 2026 10:50:44 GMT",
+        "snippet": "Musk says Google is interested in renting more computing capacity from SpaceX&nbsp;&nbsp;CNBC",
+        "source": "CNBC Finance"
+      },
+      {
+        "title": "The new ECB team could quickly be tested - Financial Times",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQOFlxNldtODc4R0VIWnRPS1pNcFNxRmFiem5TOWEzZ1JOVVF6c1gwcHdVNEQ4RFZxTHNCdmNjeDJhWTZTWGhvRW9lQ1dlRHhqdjAyajVnSWhGbG5EanVJM0VMcWU0TERHc1N3UVN0ZnE0WC1sS2JGN3M0SHFoZThsb3M0Tnc?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 12:11:05 GMT",
+        "snippet": "The new ECB team could quickly be tested&nbsp;&nbsp;Financial Times",
         "source": "FT Banks"
       },
       {
-        "title": "AI and the decryption nightmare - Financial Times",
-        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTVRXZV9rVktPQ3owVW5xcWdoR1lLTjJQZnlGZkt3SFJTTGViTmpYeTFUZTBZSEVlTkJndzZ0bXlianBnYjYzb1I5MXZqYlRFNUNYeGZic1daU3JCSWdONkVJbU1sTHc4b0RldjZzUk9qZC1sQWZVS3RFTnNNVjJPYlFxNnQ?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 18:18:27 GMT",
-        "snippet": "AI and the decryption nightmare&nbsp;&nbsp;Financial Times",
+        "title": "Will US jobs data ease calls for higher interest rates? - Financial Times",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQYUJDelhtNmJhQ3pINC1xVUs0bENpenRIQ1E3X0pwZFB2bGN6eHZOWU9nRVNQZmZYQTdaTlM0WERXYlNtZzR3WkJQSGpWNFZFN2MxeTJNNWZwZl85Z2FjRGc2ZDRiYW85NkhVMDdqR3hkY2hfQ01kT21aTXREU0hlVXlSYXM?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 12:00:00 GMT",
+        "snippet": "Will US jobs data ease calls for higher interest rates?&nbsp;&nbsp;Financial Times",
         "source": "FT Banks"
       },
       {
@@ -498,33 +498,33 @@
         "source": "FT Banks"
       },
       {
+        "title": "Albanese under pressure after Labor wiped out in Australian state election - Financial Times",
+        "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOc1Vjbm1jd0FCWGRxTGZsTE9zZlpzWmZPMXIzbW1kRWNvRl9fRXdaU2ItaTMyTXhQa0dkb3lEa193eER2MmVHTC1YNFh4MHlsRGR3d1VVTHNWMkI1cHZoN042US1qX21NQ0N4aU9sUi1VbG5FVGpIQVZDZnhnQlZUUktnMjI?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 06:31:58 GMT",
+        "snippet": "Albanese under pressure after Labor wiped out in Australian state election&nbsp;&nbsp;Financial Times",
+        "source": "FT Banks"
+      },
+      {
         "title": "\u2018Get on the AI train or get hit by it\u2019: The chase is on for a UK productivity revival - Financial Times",
         "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTzBZNFEwSTdwdmZOU3pXM1A3b0pFWjRjQmZxMjY5M09DOTdjTng5U0o4TDYyRGFvd1JZWXRxSHNINlZTNUNxMnR1NnVzMngtZWhzTnFWTmc0WXJCbmY0czBsMGxwdkZYMEExbndZbzl4LVBtaFotaTlDOTAwWVYweG9kOVA?oc=5",
         "pubDate": "Sun, 29 Nov 2026 05:01:18 GMT",
         "snippet": "\u2018Get on the AI train or get hit by it\u2019: The chase is on for a UK productivity revival&nbsp;&nbsp;Financial Times",
         "source": "FT Banks"
-      },
-      {
-        "title": "The power of clicking \u2018cancel\u2019 - Financial Times",
-        "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9KeGVfZ2UyWVBvNXRjMHQ2NzRLX2dSWGF2YzBOanNHdnFjS3ZLd1RkUFFubTd4Zjh3cVBGZXpDLWt4Q2t4QTUtSW9sLW14TFlWRmZpSE0wcGs1eFZLdm9KcERHQk9lWDR6YmI1TWxvZ08?oc=5",
-        "pubDate": "Sat, 28 Nov 2026 05:02:12 GMT",
-        "snippet": "The power of clicking \u2018cancel\u2019&nbsp;&nbsp;Financial Times",
-        "source": "FT Banks"
       }
     ],
     "singapore": [
-      {
-        "title": "Malaysia, Singapore can win bigger deals together: Economy Minister Akmal - The Business Times",
-        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdzI2OHhtWGxGZUZrMTY2ZlBEajFITzYyTWdKYlJRUE05ak9MS2NIREktZEVjSTlKMlNsU0pXck5LRnFzZVY3SzRFdHBnT3lIRjFRQ3RUbmFiVjNWck1JWW5XZU5TZWZCdVVEcmF0SEcxdC1WaVJ2RVZOTDRzZU1rZGhqb0pYLTNyMDBRQjNFa3NSOEkzdjdCdndhY0d0VXB0X256eTg1TkQtRVRRbmFDaWNTS2hIcG93YXc?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 05:35:00 GMT",
-        "snippet": "Malaysia, Singapore can win bigger deals together: Economy Minister Akmal&nbsp;&nbsp;The Business Times",
-        "source": "Business Times"
-      },
       {
         "title": "Is it lights out for Singapore\u2019s night-time economy? - The Business Times",
         "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeHZ2dkg5a2VFZ3poR1k5SmlKZ2dYU29SM1ROMU1XMFBrQ1pTd3dLdldlMHE5RlFYcGN0Tl9MdjdGWjJmc0dDd3RRZzBoR3ZYeTJKbTNtbzM3UE1Pd3cwaFJoWEtsVFQ4SklkcmowVHNVMndFSE5ZclcwcV9XYjJURm11NDR1RTFRWGtwdUJBbHJTaV9Za250Tw?oc=5",
         "pubDate": "Fri, 27 Nov 2026 06:00:00 GMT",
         "snippet": "Is it lights out for Singapore\u2019s night-time economy?&nbsp;&nbsp;The Business Times",
+        "source": "Business Times"
+      },
+      {
+        "title": "Malaysia, Singapore can win bigger deals together: Economy Minister Akmal - The Business Times",
+        "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNdzI2OHhtWGxGZUZrMTY2ZlBEajFITzYyTWdKYlJRUE05ak9MS2NIREktZEVjSTlKMlNsU0pXck5LRnFzZVY3SzRFdHBnT3lIRjFRQ3RUbmFiVjNWck1JWW5XZU5TZWZCdVVEcmF0SEcxdC1WaVJ2RVZOTDRzZU1rZGhqb0pYLTNyMDBRQjNFa3NSOEkzdjdCdndhY0d0VXB0X256eTg1TkQtRVRRbmFDaWNTS2hIcG93YXc?oc=5",
+        "pubDate": "Fri, 27 Nov 2026 05:35:00 GMT",
+        "snippet": "Malaysia, Singapore can win bigger deals together: Economy Minister Akmal&nbsp;&nbsp;The Business Times",
         "source": "Business Times"
       },
       {
@@ -549,10 +549,10 @@
         "source": "Business Times"
       },
       {
-        "title": "Singapore business groups contest US overcapacity claims, flag risks to investment and hiring - The Business Times",
-        "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaDJZSFRNcjY3UjRoR3IxeW03TGl0S1M0T2QxZDJwS3hMd2l0WnlaUjcxUDk3bERQVENsM1pob3c0RHVzdUpSZU04dmZvaEpPWUxzclFNdUF4UldqUlVvTS1lSE00Y09xMnZJTmx1a09mcF9WSkVxNWZBSE1TbnRVdVU1enFzaUI2cUJRbjBmcXpiZXRUMThBTkltb3ZtbnlMbVhzcS1NMEI3MnBYV0lwTFhWOWdTNjcxeHhnMG9oTVZmQTMwWGdETEZLRTZ5SXQxdWY5SW03OEFjU3ZfcmZQVw?oc=5",
-        "pubDate": "Thu, 26 Nov 2026 12:59:00 GMT",
-        "snippet": "Singapore business groups contest US overcapacity claims, flag risks to investment and hiring&nbsp;&nbsp;The Business Times",
+        "title": "AFS2026 Latest News & Headlines - The Business Times",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5tYVZ5cUtlU0FYWlpvTW0yMWp4VG9IWjdEWmJKdWgzbzVxQk5VWlZuQUZNNjNWSjY1MzA2TTlMU2RrQlZpQUlGdVJqZ2l4eXJ3SkFqSlRzOEJOb2I3TUE?oc=5",
+        "pubDate": "Fri, 27 Nov 2026 10:53:00 GMT",
+        "snippet": "AFS2026 Latest News & Headlines&nbsp;&nbsp;The Business Times",
         "source": "Business Times"
       },
       {
@@ -591,13 +591,6 @@
         "source": "Straits Times"
       },
       {
-        "title": "US chip equipment giant Applied Materials to grow Singapore workforce past 5,000, boost investment - The Straits Times",
-        "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOVTVHQkttNEI0UFJVbVRDZzJoNTlnbUpyY1FROHFqdWo4TXBodWRSQjJsd2JBM3hEeC1DODVBdjR5TmJaaUE0THZCZDgtVUYzRC05R3I0b3lvdF9VeldMZWRlSlhNZDR5X0FMUS1tRWtXV2R6akd1Nk0tS2RvR1pZbVpJRTViSzBKTjhXUU5rMVJrX2tIMjNqZTlCUWdrTUVVdk1UaC1Mb0JiQTE5eXFDdWp5a05EWnVkN3dkc1hPLXNYa3YzcWRNemNSTHh0c055MXRyMDhUeWdhLTBJQkFtYWlvSll5Zld0YVQ0?oc=5",
-        "pubDate": "Fri, 27 Nov 2026 04:45:00 GMT",
-        "snippet": "US chip equipment giant Applied Materials to grow Singapore workforce past 5,000, boost investment&nbsp;&nbsp;The Straits Times",
-        "source": "Straits Times"
-      },
-      {
         "title": "CNA938 Rewind - Trump\u2019s New Tariffs: Impact on Singapore\u2019s Economy and Global Trade - CNA",
         "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWTVlV3pMQ0FHVVZ5bFFwQzVBbmJQa25lcFMzRFpaRnEwQkNyRFpqMTVEbWpxQUwzdzRpdUFqc0Vqbk5vRjJxVDJVek9nSEtFVVRzQldRbzRSZXQzdVhOMVY2eXVqS3hrSUhDYVZwT0NNUmVpTzl1UG1vTTZLREV5Vm9YajhZYTRSV1JyUWl6blNxQ0hZaVpCWFRXM2FiMnU3U0VDSWJrdTQzc2ZFb2NCTm5oZ3hGRFlLbFBKdGpxNA?oc=5",
         "pubDate": "Fri, 27 Nov 2026 01:44:28 GMT",
@@ -612,6 +605,13 @@
         "source": "CNA"
       },
       {
+        "title": "Vintage toys and collectibles make a comeback as younger Singaporeans embrace nostalgia - CNA",
+        "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNZkx1blpaeExya01GZkwyakJCbVFkSVZHdkRjaVkydVV5S3I1VzU5VUpCbkhQLUZwZjhoMXZ6c3Q2SzQ1LTRKdWEzM2lzUXpMcEJQMjJoZGQxTTJjeWo0RFNxcjF4bVpHYk1DQ2tPdnV5WHlubFpldnBiQ3E0b2VRNE9n?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 15:10:30 GMT",
+        "snippet": "Vintage toys and collectibles make a comeback as younger Singaporeans embrace nostalgia&nbsp;&nbsp;CNA",
+        "source": "CNA"
+      },
+      {
         "title": "China stocks surge most in two years as Beijing vows stronger market support - CNA",
         "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVmdXZXlPMmZndldQZ2ZYNlI2ZndpcXROSThsd2hna3BPekdxS2FORUphUzZfYTN4c2d6bTlqREM5QXJ3aG5yN29KeEQxSVJwQ0d0eGQtWXRZMjlRQWljUkFLdHN0QUpOV01UUDViUC14SnNObzJHUFp0bXNURkNFaGpzeEpaZlo1MUNzc3YxMVlxSzd1ZDZtaVdzYzV4TDdQ?oc=5",
         "pubDate": "Fri, 27 Nov 2026 08:31:00 GMT",
@@ -619,52 +619,24 @@
         "source": "CNA"
       },
       {
+        "title": "CNA938 Rewind - Eat, Drink, Singapore - Chope\u2019s recommendations for November - CNA",
+        "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxObzdvUWVqVFhuSTlNYVl5dTU4dWhRQXZyZHBITzVZUWt1bkhPVGZJa2tQVklWb3dKc1ZEMWJFMV9CR1EzTFZIME5NZHlyZC1ELU1tVDJOQ29oM0M2bm1XV3pram10elJXZnNuQk9GQzVydlZJY19UalhNZF9LaUowOW0wcjJleHdNWHRhazZXbUQ4aWFMY1R1My1wak1xZ2NiRDZRZ1JnOG1xT3NhUWkzOHZUUDhBaUdiZTAwYm9HT1J4OTJtZVVYTzcyT0NTM1RlZk9UTDlxcXZXaDRHcGc?oc=5",
+        "pubDate": "Sun, 29 Nov 2026 15:11:24 GMT",
+        "snippet": "CNA938 Rewind - Eat, Drink, Singapore - Chope\u2019s recommendations for November&nbsp;&nbsp;CNA",
+        "source": "CNA"
+      },
+      {
         "title": "Money Talks - How to build a resilient portfolio that can survive market shocks - CNA",
         "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNY0laZnBmTHBZVi02RmFqNW5Ha0hFaklEcmEtNUZlWFZoTUFGc3lnUkg4TlZHaHJ6WXplYlN2alJmT3FoZ0RPZ0VTS0RtNzBscGVHRVFzdVIyVHUwYTN5ZldnUGN3TlBUMHI0S2pJUzNodTliN2pKUmxVRzFJUlZBWjczSEFVZEtXX3NKcEhoVUxrbDNIbXY5M3Y4NUVLU21ZUklLMHdsWXpoa1d5MXFSbG11bFE?oc=5",
-        "pubDate": "Sun, 29 Nov 2026 11:59:48 GMT",
+        "pubDate": "Sun, 29 Nov 2026 20:59:55 GMT",
         "snippet": "Money Talks - How to build a resilient portfolio that can survive market shocks&nbsp;&nbsp;CNA",
         "source": "CNA"
-      },
-      {
-        "title": "CNA938 Rewind - The Big Question: Should parents leave an inheritance for their children? - CNA",
-        "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNempjUDdWS3RYUHJDWkF5WWhzVnBHbkZiRGJybHo4ZHdOQzdqdlFqNUJHbGtyT1ZGQXRyVk9rblN5Q2FwelNnSEROZldqWFlnS0NUbHVRcDU0Zy1qSk4wMG5ETC1FQ1RJWTNIdTJzVjEzMEVnZ0ttQmJxNlM3Sms2QWJOcFlmQ0VRTGhxMlAwa2huTUd3dXNuVlBqUXVRNGJTRURwd1o0OXVVR0xDWDBrY0g4bVZFZmtRVURXdF96MS1obGpuaWpZTU1yTVlWSC1PZlVGcjdRVXo4dG4xWC1ycWpwM2didzk4c3c?oc=5",
-        "pubDate": "Sat, 28 Nov 2026 14:43:32 GMT",
-        "snippet": "CNA938 Rewind - The Big Question: Should parents leave an inheritance for their children?&nbsp;&nbsp;CNA",
-        "source": "CNA"
-      },
-      {
-        "title": "CNA938 Rewind - Market Watch (25/11): Reversal in Asian stock rally; South Korea and Taiwan among biggest fallers #SGToday - CNA",
-        "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQcDVOdU5YVjFfZ09YTUQyMTRaWVRWYTdWa1VFTzBWemtraFliZGt4dDgweHJyUlh6bGV1MEdZTHZKV2dqWTd0dV9iQUVXakdVdkNrcWt4dWJxSkV2VW9DbzM5d2pzb2JUT0NjRkdrWUtvVm1BMWlpUXRfUFptVi14Zlp6djJNanNCMmlBNkk4ZGJrV1RDQTM1Z2FKa1lQZVRHWVdDckVUc19YbUQ0WHZtYmpyQS1Wc0pFYWlzdmpkeU41b3lFUFAwOW5FWE53TTVjUHFBcWV5VVpkZTdLa0JTSktWSDdpaUJTTm9DYkM2aFlZWGM?oc=5",
-        "pubDate": "Sat, 28 Nov 2026 22:46:17 GMT",
-        "snippet": "CNA938 Rewind - Market Watch (25/11): Reversal in Asian stock rally; South Korea and Taiwan among biggest fallers #SGToday&nbsp;&nbsp;CNA",
-        "source": "CNA"
-      },
-      {
-        "title": "Singapore 'very disappointed' over new tariffs, urges US to reconsider - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVTBhUG5wa3oyMWZJSVhaWlo3V0hiVjlsUlN6bXRXTVdpUmVlaWFzSkFOVEF0UEc4cTJESV9CVDZiSzdvVV9tS2JOQVU0X3BPdDdXejYzM2VPWnF6UjNLMmI4ZndCa2w2WXdwTVRQaGFSZ0pfY3FFdXRhMllLVVowdWJIblU3dEUtZi1XU0Jrc1J2NS10LUFLTnNZS0o0bnB6eGlRSGVLWHJnV08xem9YV1FNMA?oc=5",
-        "pubDate": "Thu, 26 Nov 2026 15:55:30 GMT",
-        "snippet": "Singapore 'very disappointed' over new tariffs, urges US to reconsider&nbsp;&nbsp;Reuters",
-        "source": "Reuters SG"
-      },
-      {
-        "title": "Trump's new tariffs aim to prise global trade from China's grip - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOaUdXQjZTRVJvNzVESnNzMlpfZmxhTEgweFZsUHRZRTVLa29xcENmUjJaUUNjWExsaVNTREJqNlNwSFZzNXFuRUFqSlpRam4tZkZHWXEwZXQ5VlhPVFJzcmNnZEw5a3N2ZVBndnpnNzhiN1Y1NkRtU1M5WE05UmRFcGMzUVk0NXYyRTVpM05MOUhISDhmb3BPTERXcmNHWE9zc2dR?oc=5",
-        "pubDate": "Thu, 26 Nov 2026 13:04:29 GMT",
-        "snippet": "Trump's new tariffs aim to prise global trade from China's grip&nbsp;&nbsp;Reuters",
-        "source": "Reuters SG"
       },
       {
         "title": "China stocks surge most in two years as Beijing vows stronger market support - Reuters",
         "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPLWxqTUV2X2RZam8zVGVSY2ZFTzRLQkxKYjdBUVJvR1dIOVlaczllTWRmay1FM3pMOHk5SlBjYkhxaDZ4YmJXbWM3NFpSRDBuWWs3T05QS2hZU2FoVzluTzJTMVFjQmhVS3B3a3ZQSXlOc0JKLV92RHZiNFZoNUlXUW5MMk1ncnpDXzVsMnhpTGx4OWpOVnpCNjlWRlJCa1Bp?oc=5",
         "pubDate": "Fri, 27 Nov 2026 13:08:02 GMT",
         "snippet": "China stocks surge most in two years as Beijing vows stronger market support&nbsp;&nbsp;Reuters",
-        "source": "Reuters SG"
-      },
-      {
-        "title": "Dollar rally pauses for Thanksgiving - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeGRxVzhWY18xWGQzRlVEbmZBbU9lcnR5WEpveVIybFY3X0I5bVNXN2Q2NWZUTUl6eGJYQUZoeHEwSFJqYzhGZDV4Yk9OV29Qc0dXSXFEbm9PY09FQlhNWVlQb2ZEN0FlelZvQVJyT2N3WU42X3phd3ZYVVczQ0RORDFwaW5vd0NxTnozeEpYU3VIVF9NcGtGYng0VWRnT0hk?oc=5",
-        "pubDate": "Thu, 26 Nov 2026 18:20:02 GMT",
-        "snippet": "Dollar rally pauses for Thanksgiving&nbsp;&nbsp;Reuters",
         "source": "Reuters SG"
       },
       {
@@ -675,10 +647,31 @@
         "source": "Reuters SG"
       },
       {
-        "title": "Musk pledges two SpaceX shares for every US child in $18 billion AI charm offensive - Reuters",
-        "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPNklmekFZWmFURnFwVlBHa2FlTGZwYkxaSkNSRUxMV2lsanFDc2hkdGF1RGhHWlJoUTBicHFXY1B3dWxHa0xmdU5mYzFBbGpYN3Z5N2xTS2U1bVBJeVZQVHRucldkRVhsVlVfNldnTWpRclIzSjJQa0tMMnBFVGhDTS1HYzdwVlctaXowdDJtdVJaNkxLcXo2Tk9Odi1XZnI0c1JScHZycXhWRUNUZmQ4?oc=5",
-        "pubDate": "Thu, 26 Nov 2026 20:27:35 GMT",
-        "snippet": "Musk pledges two SpaceX shares for every US child in $18 billion AI charm offensive&nbsp;&nbsp;Reuters",
+        "title": "Wall Street ends higher as battered AI stocks gain in volatile week - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNVGx5dUNYcGtCM2ZGUXB0RDNfNzF5TkNJNEctdjFiak5JRHExWWZVODg2c3hDcDZCUjdpWGpVYUg2bFE4UE5NQVJZUk52UzZGS082TTJiRWN4MTVxQlNXSTlmWnkzXzlyUzJONjlGSkNzVFNFSUlvRTRXQWxpbC1mQ2llcXRWWEIwZlpnVjBDZy1LcXU0MGc?oc=5",
+        "pubDate": "Fri, 27 Nov 2026 22:10:11 GMT",
+        "snippet": "Wall Street ends higher as battered AI stocks gain in volatile week&nbsp;&nbsp;Reuters",
+        "source": "Reuters SG"
+      },
+      {
+        "title": "Australia clears gas reservation law, industry warns of prolonged uncertainty - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPR0drNmZSMkhwRWxrbXhfUkd4WUctZF8xVm1VQm9HYkRpQzh3Z3kzUXR3dDdNRldXME5ob3JQTFZVT3hJeWFXazJuTFpDYVBrM0d2NVB4cm5INERqRjA4NXZfM0N2ZFVwMldtTkxpdXo2ME9zWG9DOEM3c3g2dFp5TjFqWk1FRjZJWVI4cDhXRHlnaWhmVkdPSFpmQUZqd2h4WUdvdDFsNzc5NTVSbDdDakwzRWVYOXItcGp0R0xHMl9jNjQ?oc=5",
+        "pubDate": "Fri, 27 Nov 2026 19:59:07 GMT",
+        "snippet": "Australia clears gas reservation law, industry warns of prolonged uncertainty&nbsp;&nbsp;Reuters",
+        "source": "Reuters SG"
+      },
+      {
+        "title": "Norse Atlantic files for bankruptcy, halts flights as Iran war drives up fuel costs - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUFZ5amdzZG00RTRadGk1NlNDb0JFeTNseGJid3dwNWtNTFBvaVQ1LVdnSUs1Rkk3Uy1tTlNDVVBmMkRkV1QxU3lGcHR2ZzU0bG9PMlM4OXphZHpVVVBXNS14WnRNX2xsWEZrSXV4TjRHUlZFWUlEYldEY1NFZlRqa2xjNUE2T0l5cWJ3MTU4aGo3Qk91WVcwdHdtZWdkTEZ2bWdnUGxrVHdOYmZ4ZDVMOGtWc2U5S2ZuM1FjRQ?oc=5",
+        "pubDate": "Fri, 27 Nov 2026 19:28:17 GMT",
+        "snippet": "Norse Atlantic files for bankruptcy, halts flights as Iran war drives up fuel costs&nbsp;&nbsp;Reuters",
+        "source": "Reuters SG"
+      },
+      {
+        "title": "Morning Bid: Is this a dead turkey bounce? - Reuters",
+        "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSE5IZ1ZaakNkaEMxUmFKRGxIRHdHUGhKZXdjVkRJdXRiOXJLN1RnNmNFaEVjVVVDcGVEZTJwTjlJT1dpdTN6eDduT0NwSVpwN0c4Qzl5U3JoMFVJaWRMQ3NxMzVzZnpiRWxZQndQbmZ2SXZuTWhvaDE1OEszOUVIY2Vzaw?oc=5",
+        "pubDate": "Fri, 27 Nov 2026 05:33:00 GMT",
+        "snippet": "Morning Bid: Is this a dead turkey bounce?&nbsp;&nbsp;Reuters",
         "source": "Reuters SG"
       }
     ]
