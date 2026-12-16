@@ -1,120 +1,120 @@
 {
-  "updated": 1797329699,
+  "updated": 1797396531,
   "quotes": {
     "SPY": {
       "label": "S&P 500 (SPY)",
-      "price": 697.43,
-      "pct": -1.1144
+      "price": 688.57,
+      "pct": -1.2704
     },
     "QQQ": {
       "label": "Nasdaq (QQQ)",
-      "price": 631.8,
-      "pct": -1.3691
+      "price": 626.53,
+      "pct": -0.8341
     },
     "DIA": {
       "label": "Dow Jones (DIA)",
-      "price": 485.31,
-      "pct": -0.9996
+      "price": 477.56,
+      "pct": -1.5969
     },
     "AAPL": {
       "label": "Apple (AAPL)",
-      "price": 332.67,
-      "pct": -1.7658
+      "price": 327.68,
+      "pct": -1.5
     },
     "MSFT": {
       "label": "Microsoft (MSFT)",
-      "price": 428.19,
-      "pct": -2.6642
+      "price": 422.28,
+      "pct": -1.3802
     },
     "GOOGL": {
       "label": "Alphabet (GOOGL)",
-      "price": 266.59,
-      "pct": -0.8406
+      "price": 262.57,
+      "pct": -1.5079
     },
     "NVDA": {
       "label": "Nvidia (NVDA)",
-      "price": 123.62,
-      "pct": -3.0659
+      "price": 119.22,
+      "pct": -3.5593
     },
     "AVGO": {
       "label": "Broadcom (AVGO)",
-      "price": 348.12,
-      "pct": -0.764
+      "price": 349.95,
+      "pct": 0.5257
     },
     "JPM": {
       "label": "JPMorgan (JPM)",
-      "price": 294.09,
-      "pct": -2.9086
+      "price": 290.41,
+      "pct": -1.2513
     },
     "MS": {
       "label": "Morgan Stanley (MS)",
-      "price": 160.43,
-      "pct": -1.0668
+      "price": 158.24,
+      "pct": -1.3651
     },
     "BAC": {
       "label": "Bank of America (BAC)",
-      "price": 44.26,
-      "pct": -2.3605
+      "price": 44.21,
+      "pct": -0.113
     },
     "C": {
       "label": "Citigroup (C)",
-      "price": 106.32,
-      "pct": -1.263
+      "price": 104.29,
+      "pct": -1.9093
     },
     "WFC": {
       "label": "Wells Fargo (WFC)",
-      "price": 73.94,
-      "pct": -2.2087
+      "price": 73.23,
+      "pct": -0.9602
     },
     "HSBC": {
       "label": "HSBC (HSBC)",
-      "price": 77.51,
-      "pct": -1.1982
+      "price": 75.39,
+      "pct": -2.7351
     },
     "GS": {
       "label": "Goldman Sachs (GS)",
-      "price": 778.32,
-      "pct": -1.793
+      "price": 773.76,
+      "pct": -0.5859
     },
     "^HSI": {
       "label": "Hang Seng",
-      "price": 22126.36,
-      "pct": -1.8907646862160596
+      "price": 21943.49,
+      "pct": -2.2269462275807124
     },
     "^STI": {
       "label": "STI",
-      "price": 4759.52,
-      "pct": -3.6618270069609293
+      "price": 4744.54,
+      "pct": -3.294620254454592
     },
     "D05.SI": {
       "label": "DBS (D05)",
-      "price": 61.03,
-      "pct": -6.824427480916029
+      "price": 60.78,
+      "pct": -6.304917527362422
     },
     "U11.SI": {
       "label": "UOB (U11)",
-      "price": 33.84,
-      "pct": -4.271570014144266
+      "price": 33.96,
+      "pct": -3.467879476975551
     },
     "O39.SI": {
       "label": "OCBC (O39)",
       "price": 24.6,
-      "pct": -6.605922551252842
+      "pct": -5.602455871066759
     },
     "C6L.SI": {
       "label": "SIA (C6L)",
-      "price": 6.83,
-      "pct": 6.718749999999996
+      "price": 6.92,
+      "pct": 9.320695102685622
     },
     "Z74.SI": {
       "label": "Singtel (Z74)",
-      "price": 4.24,
-      "pct": 2.6634382566586035
+      "price": 4.21,
+      "pct": 0.238095238095233
     },
     "BN4.SI": {
       "label": "Keppel (BN4)",
-      "price": 8.41,
-      "pct": -0.9422850412249714
+      "price": 8.35,
+      "pct": -1.0663507109004722
     }
   }
 }
