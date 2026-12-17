@@ -1,55 +1,55 @@
 {
-  "updated": 1797538399,
+  "updated": 1797551054,
   "quotes": {
     "SPY": {
       "label": "S&P 500 (SPY)",
-      "price": 718.32,
-      "pct": 3.1847
+      "price": 719.14,
+      "pct": 3.3024
     },
     "QQQ": {
       "label": "Nasdaq (QQQ)",
-      "price": 666.36,
-      "pct": 4.2915
+      "price": 667.39,
+      "pct": 4.4527
     },
     "DIA": {
       "label": "Dow Jones (DIA)",
-      "price": 489.63,
-      "pct": 2.1275
+      "price": 490.23,
+      "pct": 2.2527
     },
     "AAPL": {
       "label": "Apple (AAPL)",
-      "price": 328.19,
-      "pct": 0.4961
+      "price": 328.73,
+      "pct": 0.6614
     },
     "MSFT": {
       "label": "Microsoft (MSFT)",
-      "price": 440.74,
-      "pct": 4.369
+      "price": 439.2,
+      "pct": 4.0044
     },
     "GOOGL": {
       "label": "Alphabet (GOOGL)",
-      "price": 280.13,
-      "pct": 5.312
+      "price": 279.92,
+      "pct": 5.2331
     },
     "NVDA": {
       "label": "Nvidia (NVDA)",
-      "price": 138.46,
-      "pct": 12.3134
+      "price": 137.77,
+      "pct": 11.7537
     },
     "AVGO": {
       "label": "Broadcom (AVGO)",
-      "price": 387.32,
-      "pct": 7.386
+      "price": 389.05,
+      "pct": 7.8657
     },
     "JPM": {
       "label": "JPMorgan (JPM)",
-      "price": 300.62,
-      "pct": 2.9485
+      "price": 300.9,
+      "pct": 3.0444
     },
     "MS": {
       "label": "Morgan Stanley (MS)",
-      "price": 167.95,
-      "pct": 4.084
+      "price": 167.8,
+      "pct": 3.9911
     },
     "BAC": {
       "label": "Bank of America (BAC)",
@@ -58,23 +58,23 @@
     },
     "C": {
       "label": "Citigroup (C)",
-      "price": 108.41,
-      "pct": 2.7973
+      "price": 108.27,
+      "pct": 2.6645
     },
     "WFC": {
       "label": "Wells Fargo (WFC)",
-      "price": 76.79,
-      "pct": 3.4348
+      "price": 76.95,
+      "pct": 3.6503
     },
     "HSBC": {
       "label": "HSBC (HSBC)",
-      "price": 75.92,
-      "pct": 2.2079
+      "price": 75.72,
+      "pct": 1.9386
     },
     "GS": {
       "label": "Goldman Sachs (GS)",
-      "price": 815.44,
-      "pct": 2.8375
+      "price": 814.51,
+      "pct": 2.7203
     },
     "^HSI": {
       "label": "Hang Seng",
